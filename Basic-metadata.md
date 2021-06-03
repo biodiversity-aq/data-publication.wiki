@@ -101,7 +101,7 @@ Paragraph 1 describes the dataset and has the following structure:
 
 - First sentence: `Dataset title is a x type dataset published by y`. Reference the data paper if applicable:
 
-    > ... Forest (INBO) and described (v5.5) in Stienen et al. 2016 (http://doi.org/10.3897/zookeys.555.6173).
+    > an example
 
 - More loose description of context, including geographic, temporal and taxonomic scope.
 - Indicate standardization to Darwin Core Archive and describe most relevant fields: `Here it is published as a standardized Darwin Core Archive and includes ...`
@@ -123,9 +123,9 @@ Paragraph 2 generally only applies to occurrence datasets, and describes how dat
 
 ### Paragraph 3
 
-This paragraph contains a standard phrasing regarding INBO usage norms and how to contact the people involved. It can be copy/pasted verbatim for INBO datasets, but can deviate a bit for other publishing organizations.
+This paragraph contains a standard phrasing regarding biodiversity.aq usage norms and how to contact the people involved. It can be copy/pasted verbatim for biodiversity.aq datasets, but can deviate a bit for other publishing organizations.
 
-> We have released this dataset to the public domain under a Creative Commons Zero waiver. We would appreciate it if you follow the INBO norms for data use (https://www.inbo.be/en/norms-data-use) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via opendata@inbo.be.
+> We have released this dataset with CC BY 4.0. We would appreciate it if you follow the biodiversity.aq norms for data use (web page link) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via data-biodiversity-aq@naturalsciences.be
 
 ### Paragraph 4
 
@@ -135,4 +135,4 @@ Paragraph 4 acknowledges the project and/or funding. Examples:
 
 > For all published xxxx datasets, see https://www.gbif.org/dataset/search?project_id=xxxx
 
-[LifeWatch](https://ipt.inbo.be/resource?r=dieren-exoten-natuurpunt-occurrences) occurrence dataset:
+[LifeWatch](ipt-link-for-dataset) occurrence dataset:
