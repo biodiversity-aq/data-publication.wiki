@@ -25,7 +25,7 @@ examples
 
 ## Title
 
-The title is a human readable name for the dataset, succinctly describing its scope and with capitalization where necessary. 
+The title is a human readable name for the dataset, succinctly describing its scope and with capitalization where necessary. This will be the long title of the dataset and how the dataset will be cited.
 
 ```yaml
 some examples
@@ -35,11 +35,24 @@ some examples
 
 Is set by the IPT when registering the dataset and cannot be changed later.
 
+Publishing organization | Type of datasets
+:--|:--
+Antarctic Biodiversity Information Facility (AntaBIF) | terrestrial 
+SCAR - AntOBIS | marine 
+SCAR - Microbial Antarctic Resource System | microbial 
+
+We can also publish on behalf of others. Currently we have agreements with
+
+- British Antarctic Survey
+- Italian Antarctic National Museum (MNA, section Genua)
+
+
 ## Type
 
-Is set by the IPT when creating a dataset and cannot be changed later.
+> The type of resource. The value of this field depends on the core mapping of the resource and is no longer editable if the Darwin Core mapping has already been made.
 
 ```
+Metadata-only
 Occurrence
 Sampling event
 Checklist
@@ -54,17 +67,23 @@ A dropdown menu:
 
 ## Metadata language
 
+> The language in which the metadata document is written.
+
 ```
 English
 ```
 
 ## Data language
 
+> The primary language in which the described data (not the metadata document) is written.
+
 ```
 English
 ```
 
 ## Update frequency
+
+> The frequency with which changes are made to the resource after the initial resource has been published. For convenience, its value will default to the auto-publishing interval (if auto-publishing has been turned on), however, it can always be overridden later. Please note a description of the maintenance frequency of the resource can also be entered on the Additional Metadata page.
 
 A dropdown menu:
 
@@ -76,6 +95,8 @@ Annually    # Or similar, for ongoing monitoring
 
 ## Data license
 
+> The licence that you apply to a dataset provides a standardized way to define appropriate uses of your work. GBIF encourages publishers to adopt the least restrictive licence possible from among three machine-readable options (CC0 1.0, CC-BY 4.0 or CC-BY-NC 4.0) to encourage the widest possible use and application of data. Learn more here. If you are unable to choose one of the three options, and your dataset contains occurrence data, you will not be able to register your dataset with GBIF or make it globally discoverable through GBIF.org. If you feel unable to select one of the three options, please contact the GBIF Secretariat at participation@gbif.org.
+
 For other publishing organizations, this should be discussed, but note that GBIF only allows [three licenses](https://www.gbif.org/terms) and that `CC BY-NC` does technically not meet the requirements of open data (as it excludes certain use).
 
 ```
@@ -83,6 +104,8 @@ Creative Commons — Attribution 4.0 International — CC BY 4.0
 ```
 
 ## Description
+
+> A brief overview of the resource that is being documented broken into paragraphs.
 
 The description acts as the abstract for the dataset: it should allow the user to understand its origin, scope, and terms of use. It is often the only descriptive metadata that appears on metadata portals, such as ...
 
