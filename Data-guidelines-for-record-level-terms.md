@@ -208,7 +208,7 @@ Sometimes, for example in case of living specimens, a dataset can contain record
 
 https://dwc.tdwg.org/terms/#dwc:informationWithheld
 
-Strongly recommended if substantial information is withheld (measurements, etc.). Only use the value “see metadata” and indicate in [second paragraph of description](https://github.com/biodiversity-aq/data-publication/wiki/Metadata-guidelines#paragraph-2-share-if-available).
+Strongly recommended if substantial information is withheld (measurements, etc.). Only use the value “see metadata” and indicate in [second paragraph of description](https://github.com/biodiversity-aq/data-publication/wiki/Basic-metadata#description).
 
 ## dataGeneralizations 
 
