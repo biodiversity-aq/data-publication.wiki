@@ -24,9 +24,16 @@ Home page | Do not use
 
 ### Resource contacts
 
+> The list of contacts represents the people and organisations that should be contacted to get more information about the resource, that curate the resource or to whom putative problems with the resource or its data should be addressed. 
+
 Resource contacts are the equivalent of corresponding author(s). Keep the number of contacts to a minimum: one or two.
 
+We should be included in the list of resource contacts.
+
+
 ### Resource creators
+
+> The list of creators represents the people and organisations who created the resource, in priority order. The list will be used to auto-generate the resource citation (if auto-generation is turned on). 
 
 Resource creators are all the people who contributed significantly to the dataset. This includes the main researcher, collaborators, significant data collectors and the people publishing the dataset. The **order of resource creators matters**, since it translates in the order of the authors in the dataset citation. We generally use:
 
@@ -37,9 +44,15 @@ Collaborators in alphabetical order
 Person overseeing the data publication
 ```
 
+We should not be included here. 
+
 ### Metadata providers
 
+>  The list of metadata providers represents the people and organisations responsible for producing the resource metadata.
+
 Metadata providers include those who wrote the dataset metadata. In most cases this includes the main researcher and the people who took care of publishing the dataset.
+
+We should be included in this section.
 
 ## Associated parties
 
