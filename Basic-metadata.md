@@ -17,7 +17,7 @@ Term | Status
 
 ## Shortname
 
-The shortname is used to reference the dataset on the IPT or GitHub (it is part of the URL). It should be lowercase, hyphenated and stable. It cannot be changed once the dataset is created. For occurrence datasets the shortname generally starts with the name of the originating database, so datasets of the same origin appear together (`meetnetten-`, `vis-`). The shortname always ends with the dataset type (`-occurrences` or `-checklist`). The use of `-events` has been discontinued, because datasets might change format (Occurrence Core vs Event Core).
+The shortname is used to reference the dataset on the IPT or GitHub (it is part of the URL). It should be lowercase, hyphenated and stable. It cannot be changed once the dataset is created. Shortname generally starts with the name of project, institute, taxonomic group or expedition code, so datasets of the same origin appear together (`raatd-`, `seastars-`, `antarxvii-`). 
 
 ```yaml
 examples
@@ -27,9 +27,12 @@ examples
 
 The title is a human readable name for the dataset, succinctly describing its scope and with capitalization where necessary. This will be the long title of the dataset and how the dataset will be cited.
 
-```yaml
-some examples
-```
+If it is linked to a paper, use the same name as the paper but add `-data` suffix.
+
+Example:
+
+https://ipt.biodiversity.aq/resource?r=bas_jr275_holothuroidea
+
 
 ## Publishing organization
 
@@ -46,6 +49,7 @@ We can also publish on behalf of others. Currently we have agreements with
 - British Antarctic Survey
 - Italian Antarctic National Museum (MNA, section Genua)
 
+Please get in touch with us if you like us to publish data on your behalf but your institute is not listed in the list above.
 
 ## Type
 
@@ -105,7 +109,7 @@ Annually    # Or similar, for ongoing monitoring
 
 ## Data license
 
-> The licence that you apply to a dataset provides a standardized way to define appropriate uses of your work. GBIF encourages publishers to adopt the least restrictive licence possible from among three machine-readable options (CC0 1.0, CC-BY 4.0 or CC-BY-NC 4.0) to encourage the widest possible use and application of data. Learn more here. If you are unable to choose one of the three options, and your dataset contains occurrence data, you will not be able to register your dataset with GBIF or make it globally discoverable through GBIF.org. If you feel unable to select one of the three options, please contact the GBIF Secretariat at participation@gbif.org.
+The licence that you apply to a dataset provides a standardized way to define appropriate uses of your work. We encourages publishers to adopt the least restrictive licence possible from among three machine-readable options (CC0 1.0, CC-BY 4.0 or CC-BY-NC 4.0) to encourage the widest possible use and application of data. Learn more here. If you are unable to choose one of the three options, and your dataset contains occurrence data, you will not be able to register your dataset with GBIF or make it globally discoverable through GBIF.org. If you feel unable to select one of the three options, please contact us at data-biodiversity-aq@naturalsciences.be or open an issue in this repo.
 
 For other publishing organizations, this should be discussed, but note that GBIF only allows [three licenses](https://www.gbif.org/terms) and that `CC BY-NC` does technically not meet the requirements of open data (as it excludes certain use).
 
@@ -134,7 +138,9 @@ Paragraph 1 describes the dataset and has the following structure:
 
 - First sentence: `Dataset title is a x type dataset published by y`. Reference the data paper if applicable:
 
-    > an example
+https://ipt.biodiversity.aq/resource?r=bas_jr275_holothuroidea
+
+    > 37 holothuroid species including 6 potentially new are reported from the Eastern Weddell Sea in Antarctica. Information regarding sea cucumbers in this dataset is based on Agassiz Trawl (AGT) samples collected during the British Antarctic Survey cruise JR275 on the RRS James Clark Ross in the austral summer of 2012. Species presence by site and an appendix of holothuroid identifications are included. Species occurrence in the Weddell Sea as reported by O’Loughlin et al. 2010 is updated to include new holothuroids from this expedition. 
 
 - More loose description of context, including geographic, temporal and taxonomic scope.
 - Indicate standardization to Darwin Core Archive and describe most relevant fields: `Here it is published as a standardized Darwin Core Archive and includes ...`
@@ -143,10 +149,6 @@ Paragraph 1 describes the dataset and has the following structure:
 Occurrence dataset [example](occurrence-dataset-link):
 
 > some occurrence dataset example
-
-Checklist dataset [example](checklist-dataset-link):
-
-> some checklist dataset example
 
 ### Paragraph 2
 
@@ -158,7 +160,7 @@ Paragraph 2 generally only applies to occurrence datasets, and describes how dat
 
 This paragraph contains a standard phrasing regarding biodiversity.aq usage norms and how to contact the people involved. It can be copy/pasted verbatim for biodiversity.aq datasets, but can deviate a bit for other publishing organizations.
 
-> We have released this dataset with CC BY 4.0. We would appreciate it if you follow the biodiversity.aq norms for data use (web page link) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via data-biodiversity-aq@naturalsciences.be
+> We have released this dataset with CC BY 4.0. We would appreciate it if you follow the biodiversity.aq norms for data use (https://www.scar.org/excom-meetings/xxxi-scar-delegates-2010-buenos-aires-argentina/4563-scar-xxxi-ip04b-scar-data-policy/file/) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via data-biodiversity-aq@naturalsciences.be
 
 ### Paragraph 4
 
