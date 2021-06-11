@@ -28,7 +28,7 @@ Home page | Do not use
 
 Resource contacts are the equivalent of corresponding author(s). Keep the number of contacts to a minimum: one or two.
 
-We should be included in the list of resource contacts.
+Person overseeing the data publication should be included in the list of resource contacts.
 
 
 ### Resource creators
@@ -44,7 +44,7 @@ Collaborators in alphabetical order
 Person overseeing the data publication
 ```
 
-We should not be included here. 
+We recommend that the person overseeing the data publication to be included here.
 
 ### Metadata providers
 
@@ -52,7 +52,7 @@ We should not be included here.
 
 Metadata providers include those who wrote the dataset metadata. In most cases this includes the main researcher and the people who took care of publishing the dataset.
 
-We should be included in this section.
+Person overseeing the data publication should be included in this section.
 
 ## Associated parties
 
