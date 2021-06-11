@@ -84,7 +84,12 @@ Automatically added by the IPT:
 
 ### Free keywords
 
-- Use thesaurus `n/a`
+- Use GCMD thesaurus, specify the version: 
+
+```
+GCMD Science Keywords 9.1.5: https://gcmdservices.gsfc.nasa.gov/kms/concepts/concept_scheme/sciencekeywords
+```
+
 - Keywords should only use capital letters where required
 - Restrict to a maximum of 10 keywords
 
