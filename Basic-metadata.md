@@ -17,10 +17,13 @@ Term | Status
 
 ## Shortname
 
-The shortname is used to reference the dataset on the IPT or GitHub (it is part of the URL). It should be lowercase, hyphenated and stable. It cannot be changed once the dataset is created. Shortname generally starts with the name of project, institute, taxonomic group or expedition code, so datasets of the same origin appear together (`raatd-`, `seastars-`, `antarxvii-`). 
+The shortname is used to reference the dataset on the IPT or GitHub (it is part of the URL). It should be lowercase, hyphenated and stable. It cannot be changed once the dataset is created. Shortname generally starts with the name of project, institute, expedition code or taxonomic group, so datasets of the same origin appear together (`raatd-`, `seastars-`, `antarxvii-`). 
+
+Example:
 
 ```yaml
-examples
+<institutionCode>-<expedition code>-<taxonomic group>
+bas_jr275_holothuroidea
 ```
 
 ## Title
@@ -31,8 +34,11 @@ If it is linked to a paper, use the same name as the paper but add `-data` suffi
 
 Example:
 
-https://ipt.biodiversity.aq/resource?r=bas_jr275_holothuroidea
+```
+Sea cucumbers (Echinodemata, Holothuroidea) from the JR275 expedition to the Eastern Weddell Sea, Antarctica - Data
+```
 
+https://ipt.biodiversity.aq/resource?r=bas_jr275_holothuroidea
 
 ## Publishing organization
 
@@ -49,7 +55,7 @@ We can also publish on behalf of others. Currently we have agreements with
 - British Antarctic Survey
 - Italian Antarctic National Museum (MNA, section Genua)
 
-Please get in touch with us if you like us to publish data on your behalf but your institute is not listed in the list above.
+Please get in touch with us at data-biodiversity-aq@naturalsciences.be if you like us to publish data on your behalf but your institute is not listed above.
 
 ## Type
 
@@ -105,11 +111,12 @@ A dropdown menu:
 Not planned # For datasets that are no longer updated
 As needed   # For datasets with irregular updates
 Annually    # Or similar, for ongoing monitoring
+Unknown
 ```
 
 ## Data license
 
-The licence that you apply to a dataset provides a standardized way to define appropriate uses of your work. We encourages publishers to adopt the least restrictive licence possible from among three machine-readable options (CC0 1.0, CC-BY 4.0 or CC-BY-NC 4.0) to encourage the widest possible use and application of data. Learn more here. If you are unable to choose one of the three options, and your dataset contains occurrence data, you will not be able to register your dataset with GBIF or make it globally discoverable through GBIF.org. If you feel unable to select one of the three options, please contact us at data-biodiversity-aq@naturalsciences.be or open an issue in this repo.
+The license that you apply to a dataset provides a standardized way to define appropriate uses of your work. We encourages publishers to adopt the least restrictive license possible from among three machine-readable options (CC0 1.0, CC-BY 4.0 or CC-BY-NC 4.0) to encourage the widest possible use and application of data. If you are unable to choose one of the three options, and your dataset contains occurrence data, you will not be able to register your dataset with GBIF or make it globally discoverable through GBIF.org. If you feel unable to select one of the three options, please contact us at data-biodiversity-aq@naturalsciences.be or open an issue in this repo.
 
 For other publishing organizations, this should be discussed, but note that GBIF only allows [three licenses](https://www.gbif.org/terms) and that `CC BY-NC` does technically not meet the requirements of open data (as it excludes certain use).
 
@@ -137,22 +144,19 @@ Paragraph | Content | Status
 Paragraph 1 describes the dataset and has the following structure:
 
 - First sentence: `Dataset title is a x type dataset published by y`. Reference the data paper if applicable:
-
-https://ipt.biodiversity.aq/resource?r=bas_jr275_holothuroidea
-
-    > 37 holothuroid species including 6 potentially new are reported from the Eastern Weddell Sea in Antarctica. Information regarding sea cucumbers in this dataset is based on Agassiz Trawl (AGT) samples collected during the British Antarctic Survey cruise JR275 on the RRS James Clark Ross in the austral summer of 2012. Species presence by site and an appendix of holothuroid identifications are included. Species occurrence in the Weddell Sea as reported by O’Loughlin et al. 2010 is updated to include new holothuroids from this expedition. 
-
 - More loose description of context, including geographic, temporal and taxonomic scope.
+
+
+Occurrence dataset [Sea cucumbers (Echinodemata, Holothuroidea) from the JR275 expedition to the Eastern Weddell Sea, Antarctica - Data](https://ipt.biodiversity.aq/resource?r=bas_jr275_holothuroidea):
+
+> 37 holothuroid species including 6 potentially new are reported from the Eastern Weddell Sea in Antarctica. Information regarding sea cucumbers in this dataset is based on Agassiz Trawl (AGT) samples collected during the British Antarctic Survey cruise JR275 on the RRS James Clark Ross in the austral summer of 2012. Species presence by site and an appendix of holothuroid identifications are included. Species occurrence in the Weddell Sea as reported by O’Loughlin et al. 2010 is updated to include new holothuroids from this expedition. 
+
 - Indicate standardization to Darwin Core Archive and describe most relevant fields: `Here it is published as a standardized Darwin Core Archive and includes ...`
-- Last sentence with GitHub link: `Issues with the dataset can be reported at z` 
-
-Occurrence dataset [example](occurrence-dataset-link):
-
-> some occurrence dataset example
+- Last sentence with GitHub link: `Issues with the dataset can be reported at <GitHub repo of the dataset>` 
 
 ### Paragraph 2
 
-Paragraph 2 generally only applies to occurrence datasets, and describes how data are generalized and/or withheld, so users are informed of any significant information loss. [Example]():
+Paragraph 2 generally only applies to occurrence datasets, and describes how data are generalized and/or withheld, so users are informed of any significant information loss.
 
 > Generalized and/or withheld information: as these are sensitive priority species, location information is generalized to 1, 5 or 10 km Universal Transverse Mercator (UTM) grid cells. Original locations are available upon request.
 
@@ -160,7 +164,7 @@ Paragraph 2 generally only applies to occurrence datasets, and describes how dat
 
 This paragraph contains a standard phrasing regarding biodiversity.aq usage norms and how to contact the people involved. It can be copy/pasted verbatim for biodiversity.aq datasets, but can deviate a bit for other publishing organizations.
 
-> We have released this dataset with CC BY 4.0. We would appreciate it if you follow the biodiversity.aq norms for data use (https://www.scar.org/excom-meetings/xxxi-scar-delegates-2010-buenos-aires-argentina/4563-scar-xxxi-ip04b-scar-data-policy/file/) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via data-biodiversity-aq@naturalsciences.be
+> We have released this dataset with CC BY 4.0. We would appreciate it if you follow the SCAR data policy (https://www.scar.org/excom-meetings/xxxi-scar-delegates-2010-buenos-aires-argentina/4563-scar-xxxi-ip04b-scar-data-policy/file/) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via data-biodiversity-aq@naturalsciences.be
 
 ### Paragraph 4
 
