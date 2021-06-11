@@ -63,6 +63,16 @@ Checklist
 A dropdown menu:
 
 ```yaml
+The subtype of the resource. The options for this field depend on the Type field.
+
+    Taxonomic Authority: a taxonomic checklist that is authoritative in its classification and synonymy
+    Nomenclator Authority: a nomenclatoral checklist that is authoritative in the pure names and publication information
+    Inventory Thematic: a thematic checklist that has a theme for grouping names, e.g. parasites of elephants
+    Inventory Regional: a regional checklist that has a regional commonality in grouping names, e.g. species in a protected area
+    Global Species Dataset: a taxonomic checklist with a global, spatial coverage. This subtype is used in particular by the Catalogue of Life to assemble its aggregated checklist
+    Derived from Occurrence: a taxonomic checklist that has been derived from data that was originally occurrence data
+    Specimen: Specimen data. Possible museum collection
+    Observation: Observation data. Possible monitoring and field observations
 ```
 
 ## Metadata language
