@@ -20,9 +20,11 @@ Keywords | [Free keywords](#free-keywords) | Required
 
 ### Description
 
-Keep concise. Bare minimum should be the name of the geographical area: `Southern Ocean`. Useful things to mention:
+Keep concise and general. Bare minimum should be the name of the geographical area: `Southern Ocean`. Useful things to mention:
 
 - Habitats in which species were found
+
+Recommend to use [SCAR Composite Gazetteer](https://data.aad.gov.au/aadc/gaz/scar/)
 
 Examples:
 
