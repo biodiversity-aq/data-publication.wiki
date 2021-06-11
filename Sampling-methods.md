@@ -12,7 +12,7 @@
 
 Example paragraph
 
-> All records were validated. The full processing of the data is publicly documented at <GitHub page of the dataset repo>.
+> All records were validated. The full processing of the data is publicly documented at `<GitHub page of the dataset repo>`.
 
 ### Step description
 
