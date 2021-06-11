@@ -5,9 +5,9 @@ Term | Status
 [type](#type) | Required *
 [modified](#modified) | Do not use
 [language](#language) | Required
-[license](#license) | Required
-[rightsHolder](#rightsholder) | Required
-[accessRights](#accessrights) | Strongly recommended
+[license](#license) | Share if available
+[rightsHolder](#rightsholder) | Share if available
+[accessRights](#accessrights) | Share if available
 [bibliographicCitation](#bibliographiccitation) | Do not use
 [references](#references) | Share if available
 [institutionID](#institutionid) | Avoid use
@@ -54,7 +54,7 @@ Software
 
 https://dwc.tdwg.org/terms/#dcterms:modified
 
-Information we might have in our databases is often not reflective of all changes, such as changes in related tables or changes in the mapping. A better metric is the last modified information calculated by GBIF.
+Information we might have in our databases is often not reflective of all changes, such as changes in related tables or changes in the mapping. A better metric is the last modified information calculated by GBIF and OBIS.
 
 ## language 
 
@@ -74,7 +74,7 @@ According to [GBIF occurrence license processing data blog](https://data-blog.gb
 
 > GBIF would in all cases use the license given by the data owner in their metadata, while the data owner / publisher would ensure that this accurately reflects the content of the dataset - choosing the most restrictive available license for datasets with mixed licensing, and excluding records from the published dataset that cannot be satisfied by the agreed licensing schemes.
 
-Recommendation: 
+If a dataset is from literature and have mixed license, specify it here.
 
 ## rightsHolder 
 
@@ -89,6 +89,7 @@ Organization who has the rights to the data and in the case of multiple rights h
 
 https://dwc.tdwg.org/terms/#dcterms:accessRights
 
+Share if relevant
 
 ## bibliographicCitation
 
@@ -96,13 +97,13 @@ https://dwc.tdwg.org/terms/#dcterms:bibliographicCitation
 
 `bibliographicCitation` allows for providing different citations on record level, while a single citation for the entire dataset can and should be provided in the metadata (see EML). The citation at record level can have the format of a chapter in a book, where the book is the dataset citation. The record citation will have preference over the dataset citation. We do not, however, recommend to create different citations for every record, as this will explode the number of citations and will hamper the re-use of data. 
 
-This field should not be used, it just stuffs the record with a citation that is easily outdated. Metadata is the place for citation. For checklists, the only valid use of this term is to indicate the source of the taxon record (a field `source` is not available in the taxon core, in contrast with distribution extension).
+This field should not be used if it is a complete new data. Metadata is the place for citation. For checklists, the only valid use of this term is to indicate the source of the taxon record (a field `source` is not available in the taxon core, in contrast with distribution extension). For datasets that are literature reviews, a citation of the origin of occurrence record needs to be provided.
  
 ## references 
 
 https://dwc.tdwg.org/terms/#dcterms:references
 
-Should be a URL to that record on a public website.
+Should be a URL to that record on a public website. If a scientific publication, please provide a DOI.
 
 Example:
 
@@ -116,7 +117,16 @@ https://dwc.tdwg.org/terms/#dwc:institutionID
 
 There is no single, widely-used registry for institutions, so avoid use.
 
+## institutionCode 
+
+https://dwc.tdwg.org/terms/#dwc:institutionCode
+
+> institutionCode identifies the custodian institute (often by acronym)
+
+Acronym of the organization who is custodian of the data. Should be the same as rightsholder. Should be a single organization.
+
 For physical specimens, the recommended best practice is to use a code and identifier from a collections registry such as the [Global Registry of Biodiversity Repositories](http://grbio.org/).
+
 Institution code | Institution name
 :--|:--
 AAS | British Antarctic Survey
@@ -134,25 +144,8 @@ We hardly have any collection information, so do not use.
 
 https://dwc.tdwg.org/terms/#dwc:datasetID
 
-Should be the full URL DOI of the dataset. Is generated after first publication of the dataset on GBIF, so can only be included on second publication.
+Should be the full URL DOI of the dataset. If derived from a source dataset, full URL/DOI should be provided here. 
 
-May be a globally unique identifier or an identifier specific to a collection or institution.
-
-Examples:
-
-* `https://doi.org/10.15468/wtda1m` - for the Manual of Alien Plants Belgium
-* `https://doi.org/10.15468/2dboyn` - for the Catalogue of the Rust Fungi of Belgium
-
-## institutionCode 
-
-https://dwc.tdwg.org/terms/#dwc:institutionCode
-
-> institutionCode identifies the custodian institute (often by acronym)
-
-Acronym of the organization who is custodian of the data. Should be the same as rightsholder. Should be a single organization.
-
-* Acronym of publishing organization - for other datasets
-  * Example: `BGM` for Botanical Garden Meise
 
 ## collectionCode 
 
@@ -202,6 +195,8 @@ Occurrence | A resource describing an instance of the Occurrence class. NOTE: th
 When the `basisOfRecord` is a `preservedSpecimen`, `LivingSpecimen` or `FossilSpecimen` please also add the `institutionCode`, `collectionCode` and `catalogNumber`, which will enable people to visit the collection and re-examine the material. 
 
 Sometimes, for example in case of living specimens, a dataset can contain records pointing to the origin, the in-situ sampling position as well as a record referring to the ex-situ collection. In this case please add the event type information in `type` (e.g. `eventID`, `parentEventID`).
+
+If you want to add a record from literature you should use basisOfRecord:HumanObservation with type:Text in combination with associatedReferences:Bibliographic reference
 
 
 ## informationWithheld 
