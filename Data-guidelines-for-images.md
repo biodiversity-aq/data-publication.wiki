@@ -27,14 +27,35 @@ Term | Status
 
 http://purl.org/dc/terms/type
 
+Please use DCMI Type Vocabulary:
+
+```
+StillImage
+Sound
+MovingImage
+```
+
 ## format 
 
 http://purl.org/dc/terms/format
 
+Please use [IANA registered media types](https://www.iana.org/assignments/media-types/media-types.xhtml).
+
+e.g.
+
+```
+image/jpeg
+```
 
 ## identifier 
 
 http://purl.org/dc/terms/identifier
+
+> The public URL that identifies and locates the media file directly, not the html page it might be shown on. 
+
+```
+https://zenodo.org/record/4288311/files/18N0614_d.JPG
+```
 
 ## references 
 
@@ -80,6 +101,10 @@ http://purl.org/dc/terms/source
 ## license
 
 http://purl.org/dc/terms/license
+
+```
+https://creativecommons.org/licenses/by/4.0/
+```
 
 ## rightsHolder
 
