@@ -5,20 +5,20 @@
 Term | Status
 :--|:--
 [type](#type) | Required
-[format](#format) | Required
+[format](#format) | Share if available
 [identifier](#identifier) | Required
 [references](#references) | Required
-[title](#title) | 
-[description](#description) | 
-[created](#created) | Do not use
+[title](#title) | Share if available
+[description](#description) | Strongly recommended
+[created](#created) | Share if available
 [creator](#creator) | Required
-[contributor](#contributor) | 
-[publisher](#publisher) | 
+[contributor](#contributor) | Share if available
+[publisher](#publisher) | Do not use
 [audience](#audience) | Do not use
-[source](#source) | 
+[source](#source) | Share if applicable
 [license](#license) | Required 
 [rightsHolder](#rightsHolder) | Required
-[datasetID](#datasetID) | 
+[datasetID](#datasetID) | Do not use
 
 
 # Details
@@ -72,12 +72,18 @@ http://purl.org/dc/terms/title
 
 > The media items title. Strongly recommended as in many cases this will be used as the hyperlink text, and should be used accordingly.
 
+Can be scientific name of a taxon
+
+```
+```
 
 ## description 
 
 http://purl.org/dc/terms/description
 
 > A textual description of the content of the media item
+
+Recommend to follow [recommendation for alt text description for images](https://www.deque.com/blog/great-alt-text-introduction/) so that visually impaired user can understand.
 
 
 ## created 
@@ -92,12 +98,19 @@ http://purl.org/dc/terms/creator
 
 > The person that took the image, recorded the video or sound
 
+```
+Anton P. Van de Putte, https://orcid.org/0000-0003-1336-5554 | Yi Ming Gan, https://orcid.org/0000-0001-7087-2646
+```
 
 ## contributor 
 
 http://purl.org/dc/terms/contributor
 
 > Any contributor in addition to the creator that helped in recording the media item
+
+```
+Anton P. Van de Putte, https://orcid.org/0000-0003-1336-5554 | Yi Ming Gan, https://orcid.org/0000-0001-7087-2646
+```
 
 ## publisher
 
@@ -130,6 +143,8 @@ http://purl.org/dc/terms/license
 
 > License for this media object.
 
+We recommends CC BY 4.0 license for media objects. 
+
 ```
 https://creativecommons.org/licenses/by/4.0/
 ```
@@ -139,6 +154,8 @@ https://creativecommons.org/licenses/by/4.0/
 http://purl.org/dc/terms/rightsHolder
 
 > A person or organization owning or managing rights over the media item.
+
+Use full name.
 
 ```
 Royal Belgian Institute of Natural Sciences
