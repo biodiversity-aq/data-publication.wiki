@@ -12,7 +12,7 @@ Term | Status
 [references](#references) | Share if available
 [institutionID](#institutionid) | Avoid use
 [collectionID](#collectionid) | Do not use
-[datasetID](#datasetid) | Required *
+[datasetID](#datasetid) | Share if applicable *
 [institutionCode](#institutioncode) | Required
 [collectionCode](#collectioncode) | Strongly recommended *
 [datasetName](#datasetname) | Required
