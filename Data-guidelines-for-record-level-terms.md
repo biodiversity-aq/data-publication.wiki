@@ -42,7 +42,6 @@ Interactive Resource
 PhysicalObject
 Sound
 Text
-PhysicalObject
 Collection
 Dataset
 Event
