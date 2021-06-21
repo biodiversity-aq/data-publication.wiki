@@ -94,7 +94,11 @@ A Charcotia obesa in a petri dish with a ruler.
 
 http://purl.org/dc/terms/created
 
-> The date and time this media item was taken
+> [ISO 8601 format](https://www.iso.org/iso-8601-date-and-time-format.html) of date (YYYY-MM-DD) or date/time this media item was taken
+
+```
+2021-06-10
+```
 
 ## creator
 
