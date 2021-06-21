@@ -7,7 +7,7 @@ Term | Status
 [type](#type) | Required
 [format](#format) | Share if available
 [identifier](#identifier) | Required
-[references](#references) | Required
+[references](#references) | Share if available
 [title](#title) | Share if available
 [description](#description) | Strongly recommended
 [created](#created) | Share if available
@@ -75,6 +75,7 @@ http://purl.org/dc/terms/title
 Can be scientific name of a taxon
 
 ```
+Charcotia obesa
 ```
 
 ## description 
@@ -85,6 +86,9 @@ http://purl.org/dc/terms/description
 
 Recommend to follow [recommendation for alt text description for images](https://www.deque.com/blog/great-alt-text-introduction/) so that visually impaired user can understand.
 
+```
+A Charcotia obesa in a petri dish with a ruler.
+```
 
 ## created 
 
