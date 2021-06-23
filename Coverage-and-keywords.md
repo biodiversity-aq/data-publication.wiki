@@ -53,7 +53,7 @@ Useful things to mention:
 - **Kingdom(s)** included in the dataset
 - **Phylum(s)** included in the dataset
 - Lower taxonomic ranks until the number of groups at a rank exceeds 10
-- The English vernacular names (use the Register of Antarctic Species) in lowercase and with `&` for combinations of names, e.g.: ` lanternfish, seastars & brittle stars`
+- Optional: The English vernacular names (use the Register of Antarctic Species) in lowercase and with `&` for combinations of names, e.g.: ` lanternfish, seastars & brittle stars`
 - The (limited number of) species with specific sampling focus, if applicable
 
 Example:
