@@ -164,7 +164,7 @@ Paragraph 2 generally only applies to occurrence datasets, and describes how dat
 
 This paragraph contains a standard phrasing regarding biodiversity.aq usage norms and how to contact the people involved. It can be copy/pasted verbatim for biodiversity.aq datasets, but can deviate a bit for other publishing organizations.
 
-> We have released this dataset with CC BY 4.0. We would appreciate it if you follow the SCAR data policy (https://www.scar.org/excom-meetings/xxxi-scar-delegates-2010-buenos-aires-argentina/4563-scar-xxxi-ip04b-scar-data-policy/file/) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via data-biodiversity-aq@naturalsciences.be
+> This dataset is released with CC BY 4.0. Please follow the SCAR data policy (https://www.scar.org/excom-meetings/xxxi-scar-delegates-2010-buenos-aires-argentina/4563-scar-xxxi-ip04b-scar-data-policy/file/) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via data-biodiversity-aq@naturalsciences.be
 
 ### Paragraph 4
 
