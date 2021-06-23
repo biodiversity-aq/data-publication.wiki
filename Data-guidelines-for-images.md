@@ -72,10 +72,16 @@ http://purl.org/dc/terms/title
 
 > The media items title. Strongly recommended as in many cases this will be used as the hyperlink text, and should be used accordingly.
 
-Can be scientific name of a taxon
+Can be scientific name of a taxon. Recommended to follow the format:
 
 ```
-Charcotia obesa
+[scientific name of the taxon] photographed in station [station number] during [expedition code] expedition.
+```
+
+Example:
+
+```
+Charcotia obesa photographed in station [station number] during ANTARXXVII Leg 1 expedition.
 ```
 
 ## description 
