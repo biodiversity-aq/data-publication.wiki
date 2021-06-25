@@ -9,9 +9,15 @@ Occurrence | [organismQuantityType](#organismQuantityType) | Recommend to duplic
 Occurrence | [recordedBy](#recordedBy) | Strongly recommended | | 
 GBIF Occurrence | [recordedByID](#recordedByID) | Strongly recommended | | 
 Occurrence | [individualCount](#individualCount) | Recommended | | Recommended
+Occurrence | [associatedReferences](#associatedReferences) | Share if available | | 
+Occurrence | [sex](#sex) |  Recommend to duplicate in occurrence and MoF | Recommend using MoF | 
+Occurrence | [lifeStage](#lifeStage) |  Recommend to duplicate in occurrence and MoF | Recommend using MoF | 
+Occurrence | [behavior](#behavior) |  Recommend to duplicate in occurrence and MoF | Recommend using MoF | 
+Occurrence | [occurrenceRemarks](#occurrenceRemarks) | Share if applicable | | 
 Event | [eventDate](#eventDate) | Required | Required | Required
 Event | [eventTime](#eventTime) | Share if available | | Share if available
 Event | [samplingProtocol](#samplingProtocol) | Recommended | Recommended | 
+Event | [fieldNumber](#fieldNumber) | Recommended | | 
 Location | [decimalLongitude](#decimalLongitude) | Required | Required | Recommended
 Location | [decimalLatitude](#decimalLatitude) | Required | Required | Recommended
 Location | [footprintWKT](#footprintWKT) | Share if applicable | | 
@@ -28,6 +34,8 @@ Taxon | [scientificNameID](#scientificNameID) | Required | Required |
 Taxon | [scientificNameAuthorship](#scientificNameAuthorship) | Recommended | | 
 Taxon | [taxonRank](#taxonRank) | Recommended | | Recommended
 Taxon | [kingdom](#kingdom) | Recommended | | Recommended
+Identification | [identificationQualifier](#identificationQualifier) | Share if applicable | | 
+Identification | [dateIdentified](#dateIdentified) | Strongly recommended | | 
 Identification | [identifiedBy](#identifiedBy) | Strongly recommended | | 
 GBIF Occurrence | [identifiedByID](#identifiedByID) | Strongly recommended | | 
 
@@ -126,6 +134,58 @@ OBIS recommends to add measurements to [extended Measurement or Fact (eMoF)](htt
 
 We recommend to also fill in this field in occurrence as well as [extended Measurement or Fact (eMoF)](https://obis.org/manual/dataformat/#emof) if using one because eMoF is not parsed by GBIF.
 
+### associatedReferences
+
+https://dwc.tdwg.org/terms/#dwc:associatedReferences
+
+> A list (concatenated and separated) of identifiers (publication, bibliographic reference, global unique identifier, URI) of literature associated with the occurrence.
+
+Example: If you want to add a record from literature you should use 
+
+```yaml
+basisOfRecord: HumanObservation 
+type: Text
+associatedReferences: Bibliographic reference
+```
+
+### sex
+
+https://dwc.tdwg.org/terms/#dwc:sex
+
+> The sex of the biological individual(s) represented in the Occurrence.
+
+Recommended best practice is to use a controlled vocabulary: see [BODC vocab: S10](https://vocab.nerc.ac.uk/collection/S10/current/)
+
+OBIS recommends to add measurements to [extended Measurement or Fact (eMoF)](https://obis.org/manual/dataformat/#emof) extension.
+
+We recommend to also fill in this field in occurrence as well as [extended Measurement or Fact (eMoF)](https://obis.org/manual/dataformat/#emof) if using one because eMoF is not parsed by GBIF.
+
+### lifeStage
+
+https://dwc.tdwg.org/terms/#dwc:lifeStage
+
+Recommended best practice is to use a controlled vocabulary: see [BODC vocab: S11](http://vocab.nerc.ac.uk/collection/S11/current/)
+
+OBIS recommends to add measurements to [extended Measurement or Fact (eMoF)](https://obis.org/manual/dataformat/#emof) extension.
+
+We recommend to also fill in this field in occurrence as well as [extended Measurement or Fact (eMoF)](https://obis.org/manual/dataformat/#emof) if using one because eMoF is not parsed by GBIF.
+
+### behavior
+
+https://dwc.tdwg.org/terms/#dwc:behavior
+
+No OBIS recommended vocabulary available
+
+OBIS recommends to add measurements to [extended Measurement or Fact (eMoF)](https://obis.org/manual/dataformat/#emof) extension.
+
+We recommend to also fill in this field in occurrence as well as [extended Measurement or Fact (eMoF)](https://obis.org/manual/dataformat/#emof) if using one because eMoF is not parsed by GBIF.
+
+### occurrenceRemarks
+
+https://dwc.tdwg.org/terms/#dwc:occurrenceRemarks
+
+> can hold any comments or notes about the occurrence.
+
 
 ---
 
@@ -177,9 +237,17 @@ Recommended to use vocabulary for this field:
 Please select vocabularies that are as general as possible. 
 
 More references for vocabularies:
+
+- BODC vocab L22: https://www.bodc.ac.uk/resources/vocabularies/vocabulary_search/L22/
 - [IOOS documentation](https://ioos.github.io/bio_data_guide/intro.html#controlled-vocabularies)
 - Current vocabularies used in OBIS: https://mof.obis.org/
 - OBIS manual: https://obis.org/manual/dataformat/#emof 
+
+### fieldNumber
+
+> An identifier given to the event in the field. Often serves as a link between field notes and the Event.
+
+We recommend to use the formal `station number` of a specific expedition.
 
 ---
 
@@ -209,8 +277,6 @@ WKT strings can be created using OBIS' [WKT tool](https://obis.org/maptool/). Th
 > The horizontal distance (in meters) from the given decimalLatitude and decimalLongitude describing the smallest circle containing the whole of the location. 
 
 Leave the value empty if the uncertainty is unknown, cannot be estimated, or is not applicable (because there are no coordinates). Zero is not a valid value for this term. This one is actually closely linked to the number of decimals in your latitude and longitude values.
-
-![XKCD comics explanation](#https://imgs.xkcd.com/comics/coordinate_precision.png)
 
 decimal places | decimal degrees | DMS | Object that can be unambiguously recognized at this scale | N/S or E/W at equator | E/W at 67N/S
 :--|:--|:--|:--|:--|:--|
@@ -363,6 +429,34 @@ https://dwc.tdwg.org/terms/#dwc:kingdom
 
 ## Identification
 
+### identificationQualifier
+
+https://dwc.tdwg.org/terms/#dwc:identificationQualifier
+
+A brief phrase or a standard term (“cf.”, “aff.”) to express the determiner’s doubts about the identification.
+
+The use of **confer** meaning compare and abbeviated to *cf.* in a scientific name means that the person using the name is saying the animal should be compared to a given species, as it might not be exactly the same species. It’s a way of applying a provisional name to a species and is most frequently used when new fish are discovered that look slightly different to the form normally encountered. It indicates that the fish might be a variant of the same species, but could also turn out to be something completely different.
+
+**Species affinis** (commonly abbreviated to: sp. aff., aff., or affin.) indicates that available material or evidence suggests that the proposed species is related to, has an affinity to, but is not identical to, the species with the binomial name that follows.
+
+**Species** abbreviated as sp. commonly occurs when authors are confident that some individuals belong to a particular genus but are not sure to which exact species they belong.
+
+Authors may also use “spp.” (**Species pluralis**) as a short way of saying that something applies to many species within a genus, but not to all.
+
+scientificName |	scientificNameAuthorship | identificationQualifier | taxonrank | interpretation
+:--|:--|:--|:--|:--
+Electrona |	Goode & Bean, 1896 |	aff. risso | genus | I collected something that looks like Electrona risso but I’m not sure.
+Electrona antarctica |	Günther, 1878 |	| species | I’m 100% sure this is Electrona antarctica
+Electrona |	Goode & Bean, 1896 |	sp.  | genus | I’m sure about the genus, but it could be any one of multiple species
+Electrona | Goode & Bean, 1896 | spp. | genus | I have this bag with fish; I’m sure about the genus but it could be a variety of species within the genus
+
+### dateIdentified
+
+> Use [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) standard with hyphens.
+
+This one is very seldom filled out but it is actually an important one and it should be specific. It should be the person that did the actual identification not the suprvisor.
+
+In case of a reindentification it is often useful to be able to contact the person who did the initial identification.
 
 ### identifiedBy
 
