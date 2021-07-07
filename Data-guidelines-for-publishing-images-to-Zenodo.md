@@ -21,7 +21,13 @@ Field | Status
 
 ## Upload
 
-All images need to be uploaded to root, otherwise it cannot be hot-linked. See example: https://zenodo.org/record/4288311/
+All images need to be uploaded to root, otherwise it cannot be hot-linked. See example: https://zenodo.org/record/4942307
+
+It is best to avoid having whitespace and special characters for the file names as they will be used to form the urls for the hotlink. Use `-` (hyphen) or `_` (underscore) for delimiter instead.
+
+See example: https://zenodo.org/record/4942307/files/st10_ikmt_a1.jpg
+
+
 
 ## Communities
 
