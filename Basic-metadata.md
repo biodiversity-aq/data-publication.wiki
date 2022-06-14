@@ -23,7 +23,7 @@ Example:
 
 ```yaml
 <institutionCode>-<expedition code>-<taxonomic group>
-bas_jr275_holothuroidea
+bas-jr275-holothuroidea
 ```
 
 ## Title
