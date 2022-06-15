@@ -17,13 +17,13 @@ Term | Status
 
 ## Shortname
 
-The shortname is used to reference the dataset on the IPT or GitHub (it is part of the URL). It should be lowercase, hyphenated and stable. It cannot be changed once the dataset is created. Shortname generally starts with the name of project, institute, expedition code or taxonomic group, so datasets of the same origin appear together (`raatd-`, `seastars-`, `antarxvii-`). 
+The shortname is used to reference the dataset on the IPT or GitHub (it is part of the URL). It should be lowercase, hyphenated and stable. It cannot be changed once the dataset is created. Shortname generally starts with the name of project, institute, expedition code or taxonomic group, so datasets of the same origin appear together (`raatd_`, `seastars_`, `antarxvii_`). Use hyphen within group of words and underscore to delimit the groups.
 
 Example:
 
 ```yaml
-<institutionCode>-<expedition code>-<taxonomic group>
-bas-jr275-holothuroidea
+<institution-code>_<expedition-code>_<taxonomic-group>
+bas_jr275_holothuroidea
 ```
 
 ## Title
