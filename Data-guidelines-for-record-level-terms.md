@@ -10,7 +10,7 @@ Term | Status
 [accessRights](#accessrights) | Share if available
 [bibliographicCitation](#bibliographiccitation) | Do not use
 [references](#references) | Share if available
-[institutionID](#institutionid) | Avoid use
+[institutionID](#institutionid) | Share if available
 [collectionID](#collectionid) | Do not use
 [datasetID](#datasetid) | Share if applicable *
 [institutionCode](#institutioncode) | Required
@@ -114,7 +114,11 @@ http://waarnemingen.be/waarneming/view/113530380
 
 https://dwc.tdwg.org/terms/#dwc:institutionID
 
-There is no single, widely-used registry for institutions, so avoid use.
+We recommend to use [ROR](https://ror.org/) of the institution.
+
+```
+https://ror.org/02y22ws83
+```
 
 ## institutionCode 
 
