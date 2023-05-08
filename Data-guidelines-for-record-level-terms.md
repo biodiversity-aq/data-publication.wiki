@@ -128,12 +128,11 @@ https://dwc.tdwg.org/terms/#dwc:institutionCode
 
 Acronym of the organization who is custodian of the data. Should be the same as rightsholder. Should be a single organization.
 
-For physical specimens, the recommended best practice is to use a code and identifier from a collections registry such as the [Global Registry of Biodiversity Repositories](http://grbio.org/).
+For physical specimens, the recommended best practice is to use a code and identifier from a collections registry such as the [Global Registry of Scientific Collections](https://registry.gbif.org/institution/search).
 
 Institution code | Institution name
 :--|:--
-AAS | British Antarctic Survey
-BRM | Alfred-Wegener-Institut für Polar- und Meeresforschung
+BAS | British Antarctic Survey
 MNA | The Museo Nazionale dell’Antartide (Italian National Antarctic Museum in Genoa)
 RBINS | Royal Belgian Institute of Natural Sciences 
 
@@ -183,17 +182,7 @@ Do not use this field, it is too similar in definition to rightsHolder.
 
 https://dwc.tdwg.org/terms/#dwc:basisOfRecord
 
-basisOfRecord describes the nature of record. It has a to follow a specific vocabulary. Some of these might overlap sometimes. That is why it is useful to use `type` as well.
-
-Vocabulary | Definition 
-:--|:--
-PreservedSpecimen | A specimen that has been preserved. This can be a museum specimen, a plant on an herbarium sheet, fish in a bag in a freezer.
-FossilSpecimen | A resource describing a fossilized specimen.
-LivingSpecimen | A resource describing a living specimen. For instance an animal in a zoo.
-MaterialSample | A resource describing a material sample. For instance a material sample from an organism in the wild and sample put into a collection (blood sample, biopsy).
-HumanObservation | A resource describing an observation made by one or more people. For instance an organism observed in the wild and written in field notes. Samples that were collected during an expedition but thrown back into the sea.
-MachineObservation | An output of a machine observation process. Any kind of automated sensor like camera traps.
-Occurrence | A resource describing an instance of the Occurrence class. NOTE: this value is ambiguous and hence should only be used when the resource type is unknown.
+basisOfRecord describes the nature of record. It has a to follow a [specific vocabulary](https://rs.gbif.org/vocabulary/dwc/basis_of_record.xml). Some of these might overlap sometimes. That is why it is useful to use `type` as well. 
 
 When the `basisOfRecord` is a `preservedSpecimen`, `LivingSpecimen` or `FossilSpecimen` please also add the `institutionCode`, `collectionCode` and `catalogNumber`, which will enable people to visit the collection and re-examine the material. 
 
@@ -233,6 +222,6 @@ Avoid use. Use [measurements or facts extension](http://rs.gbif.org/extension/dw
 
 This section also include recommendations from 
 
-- [OBIS manual](https://obis.org/manual/darwincore/#records)
+- [OBIS manual](https://manual.obis.org/darwin_core.html#darwin-core-terms)
 - [Darwin Core quick reference guide](https://dwc.tdwg.org/terms/#record-level)
 - [EGABI19 cource material](https://scar.github.io/EGABIcourse19/metadata-darwin-core.html#darwin-core-details)
