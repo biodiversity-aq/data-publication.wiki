@@ -170,8 +170,4 @@ This paragraph contains a standard phrasing regarding biodiversity.aq usage norm
 
 Paragraph 4 acknowledges the project and/or funding. Examples:
 
-[Example dataset with project RAATD](https://ipt.biodiversity.aq/resource?r=scar_raatd_trackingdata) sampling event dataset:
-
-> For all published RAATD datasets, see https://www.gbif.org/dataset/search?project_id=RAATD
-
-
+> This dataset is part of the Biodiversity, Evolution and Adaptation Project of the Environmental Change and Evolution Program of the British Antarctic Survey.
