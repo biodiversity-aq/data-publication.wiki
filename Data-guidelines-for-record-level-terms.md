@@ -32,22 +32,7 @@ https://dwc.tdwg.org/terms/#dwc:type
 
 The nature or genre of the resource. Must be populated with a value from the [DCMI type vocabulary](https://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/2010-10-11/).
 
-Options include
-
-```
-Image
-StillImage
-MovingImage
-Interactive Resource
-PhysicalObject
-Sound
-Text
-Collection
-Dataset
-Event
-Service
-Software
-```
+List of valid values is listed here: https://rs.gbif.org/vocabulary/dcterms/type.xml
 
 ## modified
 
@@ -79,7 +64,7 @@ If a dataset is from literature and have mixed license, specify it here.
 
 https://dwc.tdwg.org/terms/#dcterms:rightsHolder
 
-Organization who has the rights to the data and in the case of multiple rights holder, the organization who managed/made the decision to release those rights under CC0. Is often the same as publishing organization. Should be a single organization. 
+Organization who has the rights to the data and in the case of multiple rights holder, the organization who managed/made the decision to release those rights under CC0. Should be a single organization. 
 
 * Acronym of publishing organization - for other datasets
   * Example: `BGM` for Botanical Garden Meise
@@ -96,8 +81,15 @@ https://dwc.tdwg.org/terms/#dcterms:bibliographicCitation
 
 `bibliographicCitation` allows for providing different citations on record level, while a single citation for the entire dataset can and should be provided in the metadata (see EML). The citation at record level can have the format of a chapter in a book, where the book is the dataset citation. The record citation will have preference over the dataset citation. We do not, however, recommend to create different citations for every record, as this will explode the number of citations and will hamper the re-use of data. 
 
-This field should not be used if it is a complete new data. Metadata is the place for citation. For checklists, the only valid use of this term is to indicate the source of the taxon record (a field `source` is not available in the taxon core, in contrast with distribution extension). For datasets that are literature reviews, a citation of the origin of occurrence record needs to be provided.
- 
+This field should not be used if it is a complete new data. Metadata is the place for citation. For checklists, the only valid use of this term is to indicate the source of the taxon record (a field `source` is not available in the taxon core, in contrast with distribution extension). 
+
+`bibliographicCitation` is not intended for:
+
+1. References used to aid identifications. These references should be placed under `identificationReferences`.
+2. Sources used in a literature or online search for occurrences. These should be placed under `associatedReferences`.
+
+- Reference: [Confused about “bibliographicCitation”? You’re not alone](https://discourse.gbif.org/t/confused-about-bibliographiccitation-youre-not-alone/3945)
+
 ## references 
 
 https://dwc.tdwg.org/terms/#dcterms:references
@@ -225,3 +217,4 @@ This section also include recommendations from
 - [OBIS manual](https://manual.obis.org/darwin_core.html#darwin-core-terms)
 - [Darwin Core quick reference guide](https://dwc.tdwg.org/terms/#record-level)
 - [EGABI19 cource material](https://scar.github.io/EGABIcourse19/metadata-darwin-core.html#darwin-core-details)
+- 
