@@ -11,7 +11,7 @@ Term | Status
 [bibliographicCitation](#bibliographiccitation) | Do not use
 [references](#references) | Share if available
 [institutionID](#institutionid) | Share if available
-[collectionID](#collectionid) | Do not use
+[collectionID](#collectionid) | Share if available
 [datasetID](#datasetid) | Share if applicable *
 [institutionCode](#institutioncode) | Required
 [collectionCode](#collectioncode) | Strongly recommended *
@@ -94,7 +94,7 @@ This field should not be used if it is a complete new data. Metadata is the plac
 
 https://dwc.tdwg.org/terms/#dcterms:references
 
-Should be a URL to that record on a public website. If a scientific publication, please provide a DOI.
+Should be a URL to that record on a public website. 
 
 Example:
 
@@ -106,7 +106,7 @@ http://waarnemingen.be/waarneming/view/113530380
 
 https://dwc.tdwg.org/terms/#dwc:institutionID
 
-We recommend to use [ROR](https://ror.org/) of the institution.
+We recommend to use [ROR](https://ror.org/) of the institution. 
 
 ```
 https://ror.org/02y22ws83
@@ -118,7 +118,7 @@ https://dwc.tdwg.org/terms/#dwc:institutionCode
 
 > institutionCode identifies the custodian institute (often by acronym)
 
-Acronym of the organization who is custodian of the data. Should be the same as rightsholder. Should be a single organization.
+Acronym of the organization who is custodian of the data. Should be the same as rightsHolder. Should be a single organization.
 
 For physical specimens, the recommended best practice is to use a code and identifier from a collections registry such as the [Global Registry of Scientific Collections](https://registry.gbif.org/institution/search).
 
@@ -132,14 +132,7 @@ RBINS | Royal Belgian Institute of Natural Sciences
 
 https://dwc.tdwg.org/terms/#dwc:collectionID
 
-We hardly have any collection information, so do not use.
-
-## datasetID 
-
-https://dwc.tdwg.org/terms/#dwc:datasetID
-
-Should be the full URL DOI of the dataset. If derived from a source dataset, full URL/DOI should be provided here. 
-
+Share if available.
 
 ## collectionCode 
 
@@ -158,17 +151,24 @@ ABV
 UvA-BiTS
 ```
 
+## ownerInstitutionCode 
+
+https://dwc.tdwg.org/terms/#dwc:ownerInstitutionCode
+
+Do not use this field, it is too similar in definition to rightsHolder.
+
 ## datasetName 
 
 https://dwc.tdwg.org/terms/#dwc:datasetName
 
 Title of the published dataset (same as [title in metadata](https://github.com/biodiversity-aq/data-publication/wiki/Metadata-guidelines#title)) identifying the data set from which the record was derived. Is useful as a human readable name of originating dataset in aggregated data.
 
-## ownerInstitutionCode 
+## datasetID 
 
-https://dwc.tdwg.org/terms/#dwc:ownerInstitutionCode
+https://dwc.tdwg.org/terms/#dwc:datasetID
 
-Do not use this field, it is too similar in definition to rightsHolder.
+Should be the full URL DOI of the dataset. If derived from a source dataset, full URL/DOI should be provided here. 
+
 
 ## basisOfRecord 
 
@@ -176,12 +176,24 @@ https://dwc.tdwg.org/terms/#dwc:basisOfRecord
 
 basisOfRecord describes the nature of record. It has a to follow a [specific vocabulary](https://rs.gbif.org/vocabulary/dwc/basis_of_record.xml). Some of these might overlap sometimes. That is why it is useful to use `type` as well. 
 
-When the `basisOfRecord` is a `preservedSpecimen`, `LivingSpecimen` or `FossilSpecimen` please also add the `institutionCode`, `collectionCode` and `catalogNumber`, which will enable people to visit the collection and re-examine the material. 
+When the `basisOfRecord` is a `preservedSpecimen`, `LivingSpecimen` or `FossilSpecimen` please also add the `institutionCode`, `institutionID`, `collectionCode`, `collectionID` and `catalogNumber`, which will enable people to visit the collection and re-examine the material. 
 
 Sometimes, for example in case of living specimens, a dataset can contain records pointing to the origin, the in-situ sampling position as well as a record referring to the ex-situ collection. In this case please add the event type information in `type` (e.g. `eventID`, `parentEventID`).
 
-If you want to add a record from literature you should use basisOfRecord:HumanObservation with type:Text in combination with associatedReferences:Bibliographic reference
+If you want to add a record from literature you should use 
 
+Darwin Core term | value | remarks
+---|---|---
+dc:type | PhysicalObject |
+dwc:basisOfRecord | PreservedSpecimen | there had to be one 
+dwc:typeStatus | the type status of the occurrence
+dwc:associatedReferences | sources used in a literature or online search for occurrences
+?dc:references | doi of the literature
+
+References: 
+
+- [basisOfRecord from literature #62](https://github.com/tdwg/dwc-qa/issues/62)
+- [Confused about “bibliographicCitation”? You’re not alone](https://discourse.gbif.org/t/confused-about-bibliographiccitation-youre-not-alone/3945)
 
 ## informationWithheld 
 
