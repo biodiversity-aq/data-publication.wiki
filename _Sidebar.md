@@ -17,3 +17,8 @@
 
 - Guidelines for publishing to external repository
   - [[Data guidelines for publishing images to Zenodo]]
+
+- FAQ
+  - [[Using Wikidata for expedition data]]
+  - [[How to publish DNA-derived data]]
+  
