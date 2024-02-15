@@ -19,6 +19,8 @@
   - [[Data guidelines for publishing images to Zenodo]]
 
 - FAQ
-  - [[Using Wikidata for expedition data]]
-  - [[How to publish DNA-derived data]]
+  - [[Using Wikidata for expedition metadata]]
+  - [[How to publish DNA-derived data?]]
+  - [[When and how to add my dataset to SCAR network?]]
+  - [[When and how to add my dataset to OBIS network?]]
   
