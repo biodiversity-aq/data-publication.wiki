@@ -20,6 +20,7 @@
 
 - FAQ
   - [[Using Wikidata for expedition metadata]]
+  - [[How to set a preferred DOI when publishing datasets through IPT?]]
   - [[How to publish DNA-derived data?]]
   - [[When and how to add my dataset to SCAR network?]]
   - [[When and how to add my dataset to OBIS network?]]
