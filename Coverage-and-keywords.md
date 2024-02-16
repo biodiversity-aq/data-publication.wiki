@@ -80,11 +80,15 @@ Automatically added by the IPT:
 
 ### Free keywords
 
+##### [Thesaurus](https://sbclter.msi.ucsb.edu/external/InformationManagement/EML_211_schema/docs/eml-2.1.1/eml-resource.html#keywordThesaurus)
+
 - Use GCMD thesaurus: 
 
 ```
 GCMD Science Keywords: https://gcmd.earthdata.nasa.gov/KeywordViewer/
 ```
+
+##### [Keywords](https://sbclter.msi.ucsb.edu/external/InformationManagement/EML_211_schema/docs/eml-2.1.1/eml-resource.html#keyword)
 
 - Keywords should only use capital letters where required
 - Restrict to a maximum of 10 keywords
