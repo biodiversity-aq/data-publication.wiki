@@ -18,7 +18,7 @@ Keywords | [Free keywords](#free-keywords) | Required
 
 We recommend to use the "Automatically infer from source data" feature from IPT. 
 
-### Description
+### [Description](https://sbclter.msi.ucsb.edu/external/InformationManagement/EML_211_schema/docs/eml-2.1.1/eml-coverage.html#geographicDescription)
 
 Keep concise and general. Bare minimum should be the name of the geographical area. We recommend to use [SCAR Composite Gazetteer](https://data.aad.gov.au/aadc/gaz/scar/). 
 
@@ -38,9 +38,7 @@ Examples:
 
 Keep concise. Useful things to mention:
 
-- The sampling focus (is often not a monophyletic group): `alien macro invertebrates`, `waterbirds`
-- The number of species present in the dataset. Note: this is not the same as the number of unique scientific names, use `taxonRank` to filter
-- Percentages of the 3 best represented groups
+- The sampling focus (is often not a monophyletic group): `benthic invertebrates`, `waterbirds`
 
 Example:
 
