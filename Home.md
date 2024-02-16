@@ -10,7 +10,7 @@ This data publication wiki is inspired by [INBO data publication](https://github
 - [[When and how to add my dataset to SCAR network?]]
 - [[When and how to add my dataset to OBIS network?]]
   
-## Acknowledgement
+## Bibliographic references
 
 The following resources were used to create this wiki:
 
