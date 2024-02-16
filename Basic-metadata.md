@@ -26,7 +26,7 @@ Example:
 bas_jr275_holothuroidea
 ```
 
-## Title
+## [Title](https://sbclter.msi.ucsb.edu/external/InformationManagement/EML_211_schema/docs/eml-2.1.1/eml-resource.html#title)
 
 The title is a human readable name for the dataset, succinctly describing its scope and with capitalization where necessary. This will be the long title of the dataset and how the dataset will be cited.
 
@@ -53,7 +53,7 @@ SCAR - Microbial Antarctic Resource System | microbial
 We can also publish on behalf of others. Currently we have agreements with
 
 - British Antarctic Survey
-- Italian Antarctic National Museum (MNA, section Genua)
+- Italian Antarctic National Museum (MNA, section Genoa)
 
 Please get in touch with us at data-biodiversity-aq@naturalsciences.be if you like us to publish data on your behalf but your institute is not listed above.
 
