@@ -162,9 +162,13 @@ Paragraph 2 generally only applies to occurrence datasets, and describes how dat
 
 ### Paragraph 3
 
-This paragraph contains a standard phrasing regarding biodiversity.aq usage norms and how to contact the people involved. It can be copy/pasted verbatim for biodiversity.aq datasets, but can deviate a bit for other publishing organizations.
+This paragraph contains a standard phrasing regarding biodiversity.aq usage norms, acknowledgement for support and how to contact the people involved. It can be copy/pasted verbatim for biodiversity.aq datasets, but can deviate a bit for other publishing organizations.
 
-> Please follow the guidelines from the SCAR Data Policy (SCAR, 2023) when using the data. Please contact us via the contact information provided in the metadata or via data-biodiversity-aq@naturalsciences.be for any inquiry about this dataset. Issues with dataset can be reported at https://github.com/biodiversity-aq/data-publication/
+> This dataset was published as open data with technical support provided by SCAR Antarctic Biodiversity Portal (biodiversity.aq). Please follow the guidelines from the SCAR Data Policy (SCAR, 2023) when using the data. Please contact us via the contact information provided in the metadata or via data-biodiversity-aq@naturalsciences.be for any inquiry about this dataset. Issues with dataset can be reported at https://github.com/biodiversity-aq/data-publication/
+
+The SCAR Data Policy referenced should be included in the bibliography section of the dataset:
+
+> The Scientific Committee on Antarctic Research. “SCAR Report 42 - September 2022 - SCAR Data Policy (2022)”. Zenodo, April 13, 2023. https://doi.org/10.5281/zenodo.7825314.
 
 ### Paragraph 4
 
