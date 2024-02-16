@@ -1,6 +1,6 @@
 ## Project data
 
-### Title
+### [Title](https://sbclter.msi.ucsb.edu/external/InformationManagement/EML_211_schema/docs/eml-2.1.1/eml-project.html#title)
 
 The full name and acronym of the project.
 
@@ -32,10 +32,10 @@ Follows the paragraph below:
 This project is funded by [full name of funder]. Grant number: [grant number]
 ```
 
-### Study area description
+### [Study area description](https://sbclter.msi.ucsb.edu/external/InformationManagement/EML_211_schema/docs/eml-2.1.1/eml-project.html#studyAreaDescription)
 
-Share if applicable
+Share if applicable. Documents the physical area associated with the research project. It can include descriptions of the geographic, temporal, and taxonomic coverage of the research location and descriptions of domains (themes) of interest such as climate, geology, soils or disturbances.
 
-### Design description
+### [Design description](https://sbclter.msi.ucsb.edu/external/InformationManagement/EML_211_schema/docs/eml-2.1.1/eml-project.html#designDescription)
 
-Share if applicable
+Share if applicable. Contains general textual descriptions of research design. It can include detailed accounts of goals, motivations, theory, hypotheses, strategy, statistical design, and actual work. Literature citations may also be used to describe the research design.
