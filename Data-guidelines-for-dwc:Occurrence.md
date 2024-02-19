@@ -39,7 +39,7 @@ Anton Van de Putte | Yi-Ming Gan
 
 ### [recordedByID](http://rs.tdwg.org/dwc/terms/recordedByID)
 
-Populating this field and recordedBy allows people to be recognised for their work. This field is used by [Bionomia](https://bionomia.net/). We recommend to use only ORCID or Wikidata QID for this.
+Populating this field and `recordedBy` allows people to be recognised for their work. This field is used by [Bionomia](https://bionomia.net/). We recommend to use only ORCID or Wikidata QID for this.
 
 e.g.
 
