@@ -12,8 +12,7 @@
   - [[Data guidelines for dwc:Occurrence]]
   - [[Data guidelines for dwc:Event]]
   - [[Data guidelines for dwc:Location]]
-  - [[Data guidelines for dwc:Taxon]]
-  - [[Data guidelines for dwc:Identification]]
+  - [[Data guidelines for dwc:Taxon and dwc:Identification]]
   - [[Data guidelines for record-level terms]]
 
 - Data guidelines based on cores:
