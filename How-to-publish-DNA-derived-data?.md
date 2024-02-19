@@ -1,1 +1,1 @@
-Please refer to the [Publishing DNA-derived data through biodiversity data platforms](https://doi.org/10.35035/doc-vf1a-nr22). 
+Please refer to the guide [Publishing DNA-derived data through biodiversity data platforms](https://doi.org/10.35035/doc-vf1a-nr22). 
