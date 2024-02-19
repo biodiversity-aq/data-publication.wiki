@@ -5,7 +5,7 @@ Term | Status
 [type](#type) | Required *
 [modified](#modified) | Do not use
 [language](#language) | Required
-[license](#license) | Share if available
+[license](#license) | Share if applicable *
 [rightsHolder](#rightsholder) | Share if available
 [accessRights](#accessrights) | Share if available
 [bibliographicCitation](#bibliographiccitation) | Do not use
@@ -15,7 +15,7 @@ Term | Status
 [datasetID](#datasetid) | Share if applicable *
 [institutionCode](#institutioncode) | Required
 [collectionCode](#collectioncode) | Strongly recommended *
-[datasetName](#datasetname) | Required
+[datasetName](#datasetname) | Share if applicable *
 [ownerInstitutioncode](#ownerinstitutioncode) | Do not use
 [basisOfRecord](#basisofrecord) | Required
 [informationWithheld](#informationwithheld) | Strongly recommended *
@@ -229,4 +229,4 @@ This section also include recommendations from
 - [OBIS manual](https://manual.obis.org/darwin_core.html#darwin-core-terms)
 - [Darwin Core quick reference guide](https://dwc.tdwg.org/terms/#record-level)
 - [EGABI19 cource material](https://scar.github.io/EGABIcourse19/metadata-darwin-core.html#darwin-core-details)
-- 
+
