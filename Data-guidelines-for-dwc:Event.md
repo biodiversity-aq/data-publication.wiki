@@ -35,6 +35,3 @@ If the `eventTime` crosses midnight, please use `eventDate` instead. Example:
 
 ### [fieldNumber](http://rs.tdwg.org/dwc/terms/fieldNumber)
 
-We recommend to use this field for station number. Please consider using the [DEIMS](https://deims.org/) ID whenever possible. Example:
-
-> https://deims.org/a0df48f6-bd2b-42b2-919a-77cb41220440
