@@ -1,6 +1,6 @@
 | Term                                          | Status                  | Remarks |
 |-----------------------------------------------|-------------------------|---------|
-| [decimalLongitude](http://rs.tdwg.org/dwc/terms/decimalLongitude) | Required | If the original recorded value is not in decimal degrees, please keep the original recorded value in verbatimLongitude or verbatimCoordinates with corresponding SRS in verbatimSRS. If the geometry is a polygon or a line, decimalLongitude and decimalLatitude should be the centroid. Please consult [OBIS manual](https://manual.obis.org/darwin_core.html#location). |
+| [decimalLongitude](http://rs.tdwg.org/dwc/terms/decimalLongitude) | Required |  |
 | [decimalLatitude](http://rs.tdwg.org/dwc/terms/decimalLatitude)   | Required | If the original recorded value is not in decimal degrees, please keep the original recorded value in verbatimLatitude or verbatimCoordinates with corresponding SRS in verbatimSRS. If the geometry is a polygon or a line, decimalLongitude and decimalLatitude should be the centroid. Please consult [OBIS manual](https://manual.obis.org/darwin_core.html#location). |
 | [footprintWKT](http://rs.tdwg.org/dwc/terms/footprintWKT)         | Share if applicable | If the geometry is a polygon, the well-known text needs to be closed with the first coordinate in clockwise order. You can visualise the WKT at [wktmap.com](https://wktmap.com/). |
 | [footprintSRS](http://rs.tdwg.org/dwc/terms/footprintSRS)         | Share if applicable |         |
@@ -17,3 +17,13 @@
 | [verbatimSRS](http://rs.tdwg.org/dwc/terms/verbatimSRS)           | Share if available |         |
 | [verbatimLocality](http://rs.tdwg.org/dwc/terms/verbatimLocality) | Share if available |         |
 | [verbatimDepth](http://rs.tdwg.org/dwc/terms/verbatimDepth)       | Share if available |         |
+
+
+### Recorded coordinates are not in decimal degrees.
+
+If the original recorded value is not in decimal degrees, please keep the original recorded value in verbatimLongitude, verbatimLatitude or verbatimCoordinates with corresponding SRS in verbatimSRS. Please convert the coordinates into decimal degrees and fill in the value for decimalLongitude and decimalLatitude. 
+
+### dwc:Location is not a point
+
+If the geometry is a polygon or a line, decimalLongitude and decimalLatitude should be the centroid. Please consult [OBIS manual](https://manual.obis.org/darwin_core.html#location) and [Georeferencing Best Practices](https://docs.gbif.org/georeferencing-best-practices/1.0/en/#extent-of-a-location)
+
