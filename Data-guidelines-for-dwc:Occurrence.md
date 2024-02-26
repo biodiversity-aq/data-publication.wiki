@@ -82,12 +82,12 @@ Must have a corresponding `organismQuantity`. We recommend to also add the measu
 
 Recommend to use controlled vocabulary: [BODC S10](https://www.bodc.ac.uk/resources/vocabularies/vocabulary_search/S10/)
 
-We recommend to also add the measurements to [extended Measurement or Fact (eMoF)](https://rs.gbif.org/extension/obis/extended_measurement_or_fact_2023-08-28.xml) extension whenever possible to allow user query specific vocabulary using the field `measurementTypeID`. Guidelines to do this is available in [OBIS manual](https://manual.obis.org/vocabulary.html#guidelines-to-populate-measurementvalueid).
+We recommend to also add the measurements to [extended Measurement or Fact (eMoF)](https://rs.gbif.org/extension/obis/extended_measurement_or_fact_2023-08-28.xml) extension whenever possible to allow user query specific vocabulary using the field `measurementTypeID` and `measurementValueID`. Guidelines to do this is available in [OBIS manual](https://manual.obis.org/vocabulary.html#guidelines-to-populate-measurementvalueid).
 
 ### [lifeStage](http://rs.tdwg.org/dwc/terms/lifeStage)
 
 Recommend to use controlled vocabulary: [GBIF LifeStage](https://registry.gbif.org/vocabulary/LifeStage/concepts) or [BODC S11](https://www.bodc.ac.uk/resources/vocabularies/vocabulary_search/S11/)
 
-We recommend to also add the measurements to [extended Measurement or Fact (eMoF)](https://rs.gbif.org/extension/obis/extended_measurement_or_fact_2023-08-28.xml) extension whenever possible to allow user query specific vocabulary using the field `measurementTypeID`. Guidelines to do this is available in [OBIS manual](https://manual.obis.org/vocabulary.html#guidelines-to-populate-measurementvalueid).
+We recommend to also add the measurements to [extended Measurement or Fact (eMoF)](https://rs.gbif.org/extension/obis/extended_measurement_or_fact_2023-08-28.xml) extension whenever possible to allow user query specific vocabulary using the field `measurementTypeID` and `measurementValueID`. Guidelines to do this is available in [OBIS manual](https://manual.obis.org/vocabulary.html#guidelines-to-populate-measurementvalueid).
 
 
