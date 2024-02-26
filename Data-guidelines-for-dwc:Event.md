@@ -33,5 +33,10 @@ If the `eventTime` crosses midnight, please use `eventDate` instead. Example:
 
 ### [samplingProtocol](http://rs.tdwg.org/dwc/terms/samplingProtocol)
 
+We encourage you to specify the sampling protocol used together with the DOI of your protocol/cruise report. For example:
+
+> Beam trawl  | Nansen Legacy Sampling Protocols Version 10 (https://doi.org/10.7557/nlrs.6684) 
+
 ### [fieldNumber](http://rs.tdwg.org/dwc/terms/fieldNumber)
 
+We encourage to specify station number using this field
