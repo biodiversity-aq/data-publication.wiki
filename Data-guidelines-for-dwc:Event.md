@@ -19,7 +19,7 @@ Example:
 
 ### [eventDate](http://rs.tdwg.org/dwc/terms/eventDate)
 
-[ISO 8601 durations](https://en.wikipedia.org/wiki/ISO_8601#Durations) should not be used. How [GBIF](https://www.gbif.org/) interpret temporal information is documented in the [technical documentation](https://techdocs.gbif.org/en/data-processing/temporal-interpretation).
+[ISO 8601 durations](https://en.wikipedia.org/wiki/ISO_8601#Durations) should not be used. How [GBIF](https://www.gbif.org/) interprets temporal information is documented in the [technical documentation](https://techdocs.gbif.org/en/data-processing/temporal-interpretation).
 
 ### [year](http://rs.tdwg.org/dwc/terms/year)  
 
