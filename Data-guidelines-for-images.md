@@ -1,3 +1,5 @@
+You can follow the recommendations of OBIS [here](https://manual.obis.org/other_data_types.html#other-data-types).
+
 [Simple Multimedia extension](https://rs.gbif.org/extension/gbif/1.0/multimedia.xml) will be used to link images to the core (Occurrence, Sampling Event or Checklist).
 
 # Terms
