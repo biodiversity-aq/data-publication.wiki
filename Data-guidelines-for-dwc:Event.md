@@ -1,11 +1,11 @@
-| Term                                                              | Status                         | Remarks |
-|-------------------------------------------------------------------|--------------------------------|---------|
-| [eventID](#eventID)                   | Required/Strongly recommended  | Required if use Sampling Event core. |
-| [eventDate](#eventDate)               | Required                       |         |
-| [year](#year)                         | Required                       |         |
-| [eventTime](#eventTime)               | Share if available             |         |
-| [samplingProtocol](#samplingProtocol) | Recommended                    | Refer to a section in cruise report with a DOI whenever possible. 
-| [fieldNumber](#fieldNumber)           | Share if available             | Please use this field for station number. |
+| Term                                                              | Status                         
+|-------------------------------------------------------------------|--------------------------------
+| [eventID](#eventID)                   | Required/Strongly recommended  
+| [eventDate](#eventDate)               | Required                       
+| [year](#year)                         | Required                       
+| [eventTime](#eventTime)               | Share if available             
+| [samplingProtocol](#samplingProtocol) | Recommended                     
+| [fieldNumber](#fieldNumber)           | Share if available             
 
 ### [eventID](http://rs.tdwg.org/dwc/terms/eventID) 
 
