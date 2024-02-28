@@ -1,44 +1,5 @@
 # Terms
 
-DwC class | Term | Status | OBIS | GBIF
-:--| :--|:--|:--|:--
-Occurrence | [occurrenceID](#occurrenceID) | Required | Required | Required
-Occurrence | [occurrenceStatus](#occurrenceStatus) | Required | Required | 
-Occurrence | [organismQuantity](#organismQuantity) | Recommend to duplicate in occurrence and MoF | Recommend using MoF | Strongly recommended
-Occurrence | [organismQuantityType](#organismQuantityType) | Recommend to duplicate in occurrence and MoF | Recommend using MoF | Strongly recommended
-Occurrence | [recordedBy](#recordedBy) | Strongly recommended | | 
-GBIF Occurrence | [recordedByID](#recordedByID) | Strongly recommended | | 
-Occurrence | [individualCount](#individualCount) | Recommended | | Strongly recommended
-Occurrence | [associatedReferences](#associatedReferences) | Share if available | | 
-Occurrence | [sex](#sex) |  Recommend to duplicate in occurrence and MoF | Recommend using MoF | 
-Occurrence | [lifeStage](#lifeStage) |  Recommend to duplicate in occurrence and MoF | Recommend using MoF | 
-Occurrence | [behavior](#behavior) |  Recommend to duplicate in occurrence and MoF | Recommend using MoF | 
-Occurrence | [occurrenceRemarks](#occurrenceRemarks) | Share if applicable | | 
-Event | [eventDate](#eventDate) | Required | Required | Required
-Event | [eventTime](#eventTime) | Share if available | | Share if available
-Event | [samplingProtocol](#samplingProtocol) | Recommended | Recommended | 
-Event | [fieldNumber](#fieldNumber) | Recommended | | 
-Location | [decimalLongitude](#decimalLongitude) | Required | Required | Strongly recommended
-Location | [decimalLatitude](#decimalLatitude) | Required | Required | Strongly recommended
-Location | [footprintWKT](#footprintWKT) | Share if applicable | | 
-Location | [coordinateUncertaintyInMeters](#coordinateUncertaintyInMeters) | Required | Recommended | Strongly recommended
-Location | [geodeticDatum](#geodeticDatum) | Required | Recommended | Strongly recommended
-Location | [locality](#locality) | Share if available
-Location | [verbatimLocality](#verbatimLocality) | Do not use
-Location | [country](#country) | Share if available | | Share if available
-Location | [countryCode](#countryCode) | Recommended | | Strongly recommended
-Location | [minimumDepthInMeters](#minimumDepthInMeters) | Recommended | Recommended |
-Location | [maximumDepthInMeters](#maximumDepthInMeters) | Recommended | Recommended |
-Taxon | [scientificName](#scientificName) | Required | Required | Required
-Taxon | [scientificNameID](#scientificNameID) | Required | Required | 
-Taxon | [scientificNameAuthorship](#scientificNameAuthorship) | Recommended | | 
-Taxon | [taxonRank](#taxonRank) | Recommended | | Strongly recommended
-Taxon | [kingdom](#kingdom) | Recommended | | Strongly recommended
-Identification | [identificationQualifier](#identificationQualifier) | Share if applicable | | 
-Identification | [dateIdentified](#dateIdentified) | Strongly recommended | | 
-Identification | [identifiedBy](#identifiedBy) | Strongly recommended | | 
-Identification | [identifiedByID](#identifiedByID) | Strongly recommended | | 
-
 
 
 # Details
