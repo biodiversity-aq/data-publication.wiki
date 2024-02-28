@@ -1,6 +1,6 @@
 | Term                                                              | Status                         
 |-------------------------------------------------------------------|--------------------------------
-| [eventID](#eventID)                   | Required/Strongly recommended  
+| [eventID](#eventID)                   | Required if using Event Core
 | [eventDate](#eventDate)               | Required                       
 | [year](#year)                         | Required                       
 | [eventTime](#eventTime)               | Share if available             
