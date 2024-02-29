@@ -14,22 +14,23 @@ Field | Status
 [Keywords](#keywords) | Recommended
 [Additional notes](#additional-notes) | Recommended
 [License](#license) | Required
-[Related/alternate identifiers](#relatedalternate-identifiers) | Required
+[Related works](#related-works) | Required
 [Contributors](#contributors) | Required
 [References](#references) | Share if available
 
 
 ## Upload
 
-All images need to be uploaded to root, otherwise it cannot be hot-linked. See example: https://zenodo.org/record/4942307
+All images need to be uploaded to root, otherwise it cannot be hot-linked. Please see example: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4942307.svg)](https://doi.org/10.5281/zenodo.4942307)
 
-It is best to avoid having whitespace and special characters for the file names as they will be used to form the urls for the hotlink. Use `-` (hyphen) or `_` (underscore) for delimiter instead.
+It is best to avoid having whitespace and special characters for the file names as they will be used to form the urls for the hotlink. Use `-` (hyphen) or `_` (underscore) for delimiter instead. Example:
 
-See example: https://zenodo.org/record/4942307/files/st10_ikmt_a1.jpg
-
+> https://zenodo.org/record/4942307/files/st10_ikmt_a1.jpg
 
 
 ## Communities
+
+Please add the Zenodo repository to
 
 - SCAR Scientific Committee on Antarctic Research
 - SCAR Antarctic Biodiversity Portal
@@ -75,9 +76,9 @@ Follow the format of:
 
 Field | Recommendation
 :--|:--
-Name | Use the format recommended by Zenodo: `[family name], [given name]`
-Affiliation | Use the full name
-ORCID | Provide whenever possible
+Name | Please use the format recommended by Zenodo: `[family name], [given name]`
+Affiliation | Use the full affiliation
+ORCID | Please provide whenever possible
 
 ## Description
 
@@ -93,11 +94,11 @@ Paragraph 2 indicates the dataset associated with this upload.
 
 Paragraph 3 is a standard paragraph across all datasets about data policy.
 
-> The photographs of this upload are published under the license CC BY 4.0. We would appreciate it if you follow the SCAR data policy (https://www.scar.org/excom-meetings/xxxi-scar-delegates-2010-buenos-aires-argentina/4563-scar-xxxi-ip04b-scar-data-policy/file/) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via data-biodiversity-aq@naturalsciences.be.
+> The photographs of this upload are published under the license . Please follow the guidelines from the SCAR Data Policy (SCAR, 2023) when using the data. If you have any questions regarding this dataset, please contact us via the contact information provided in the metadata or via data-biodiversity-aq@naturalsciences.be. 
 
 ## Version 
 
-1.0 for first version. Minor changes - version number incremental with 0.1. Major changes - incremental by 1.0.
+1.0 for first version. We recommend to follow [semantic versioning](https://semver.org/). Minor changes - version number incremental with 0.1. Major changes - incremental by 1.0.
 
 ```
 1.0
@@ -111,30 +112,35 @@ English
 
 ## Keywords
 
-Use same keywords as dataset in IPT.
+You may use the same keywords as your dataset.
 
 ## Additional notes
 
-Include funding source/funding agency requirement.
+Please include funding source/funding agency requirement.
 
 ## License
+
+We recommend `Creative Commons Zero v1.0 Universal` or `Creative Commons Attribution 4.0 International`. Please note that this is the license for the media and it does not need to be the same as your dataset.
 
 ```yaml
 Access right: Open Access
 License: Creative Commons Attribution 4.0 International
 ```
 
-## Related/alternate identifiers
+## Related works
+
+Please include DOI of GBIF dataset here. For example:
 
 ```yaml
-IPT dataset url
-is supplemented by this upload
-Dataset
+Relation: Is supplemented by
+Identifier: 10.15468/wm92xr
+Scheme: DOI
+Resource type: Dataset
 ```
 
 ## Contributors
 
-We recommend to include data collectors and data managers.
+We recommend to include photographers, data collectors and data managers.
 
 ## References
 
