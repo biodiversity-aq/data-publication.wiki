@@ -140,6 +140,6 @@ We recommend to include data collectors and data managers.
 
 Include references in Chicago Manual of style 17th edition (author-date) citation format.
 
-Same as bibliographic citations in IPT.
+
 
 
