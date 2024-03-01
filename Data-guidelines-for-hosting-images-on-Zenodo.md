@@ -1,4 +1,4 @@
-# Fields
+## Fields
 
 Field | Status
 :--|:--
@@ -18,8 +18,9 @@ Field | Status
 [Additional notes](#additional-notes) | Recommended
 [References](#references) | Share if available
 
+## Details
 
-## Tips when upload multimedia files to Zenodo to be hot-linked to simple multimedia extension
+### Tips when uploading multimedia files to Zenodo to be hot-linked to simple multimedia extension
 
 All multimedia files need to be uploaded to root, otherwise it cannot be hot-linked. Please see example: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4942307.svg)](https://doi.org/10.5281/zenodo.4942307)
 
@@ -28,14 +29,14 @@ It is best to avoid having whitespace and special characters for the file names 
 > https://zenodo.org/record/4942307/files/st10_ikmt_a1.jpg
 
 
-## Communities
+### Communities
 
 Please add the Zenodo repository to
 
 - SCAR Scientific Committee on Antarctic Research
 - SCAR Antarctic Biodiversity Portal
 
-## Upload type
+### Upload type
 
 For specimen/still images:
 
@@ -50,11 +51,7 @@ For video/audio, moving images:
 Video/Audio
 ```
 
-## DOI
-
-Let Zenodo registers a new DOI for you.
-
-## Publication date
+### Publication date
 
 ISO 8601 format (YYYY-MM-DD) date of the first publication. e.g.
 
@@ -62,7 +59,7 @@ ISO 8601 format (YYYY-MM-DD) date of the first publication. e.g.
 2021-06-14
 ```
 
-## Title
+### Title
 
 Follow the format of:
 
@@ -70,7 +67,7 @@ Follow the format of:
 [Title of dataset] - images
 ```
 
-## Authors 
+### Authors 
 
 [Resource creators](https://github.com/biodiversity-aq/data-publication/wiki/Contacts#resource-creators) of dataset on EML.
 
@@ -80,7 +77,7 @@ Name | Please use the format recommended by Zenodo: `[family name], [given name]
 Affiliation | Use the full affiliation
 ORCID | Please provide whenever possible
 
-## Description
+### Description
 
 3 paragraphs of description.
 
@@ -96,29 +93,13 @@ Paragraph 3 is a standard paragraph across all datasets about data policy.
 
 > The photographs of this upload are published under the license . Please follow the guidelines from the SCAR Data Policy (SCAR, 2023) when using the data. If you have any questions regarding this dataset, please contact us via the contact information provided in the metadata or via data-biodiversity-aq@naturalsciences.be. 
 
-## Version 
-
-1.0 for first version. We recommend to follow [semantic versioning](https://semver.org/). Minor changes - version number incremental with 0.1. Major changes - incremental by 1.0.
-
-```
-1.0
-```
-
-## Language
+### Language
 
 ```
 English
 ```
 
-## Keywords
-
-You may use the same keywords as your dataset.
-
-## Additional notes
-
-Please include funding source/funding agency requirement.
-
-## License
+### License
 
 We recommend `Creative Commons Zero v1.0 Universal` or `Creative Commons Attribution 4.0 International`. Please note that this is the license for the media and it does not need to be the same as your dataset.
 
@@ -127,7 +108,24 @@ Access right: Open Access
 License: Creative Commons Attribution 4.0 International
 ```
 
-## Related works
+### Contributors
+
+We recommend to include photographers, data collectors and data managers.
+
+### DOI
+
+Let Zenodo registers a new DOI for you.
+
+### Version 
+
+1.0 for first version. We recommend to follow [semantic versioning](https://semver.org/). Minor changes - version number incremental with 0.1. Major changes - incremental by 1.0.
+
+```
+1.0
+```
+
+
+### Related works
 
 Please include DOI of GBIF dataset here. For example:
 
@@ -138,11 +136,18 @@ Scheme: DOI
 Resource type: Dataset
 ```
 
-## Contributors
 
-We recommend to include photographers, data collectors and data managers.
+### Keywords
 
-## References
+You may use the same keywords as your dataset.
+
+
+### Additional notes
+
+Please include funding source/funding agency requirement.
+
+
+### References
 
 Include references in Chicago Manual of style 17th edition (author-date) citation format.
 
