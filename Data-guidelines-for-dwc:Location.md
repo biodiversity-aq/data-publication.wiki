@@ -2,15 +2,15 @@
 |-----------------------------------------------|-------------------------
 | [decimalLongitude](http://rs.tdwg.org/dwc/terms/decimalLongitude) | Required 
 | [decimalLatitude](http://rs.tdwg.org/dwc/terms/decimalLatitude)   | Required 
-| [footprintWKT](http://rs.tdwg.org/dwc/terms/footprintWKT)         | Share if applicable 
-| [footprintSRS](http://rs.tdwg.org/dwc/terms/footprintSRS)         | Share if applicable 
 | [coordinateUncertaintyInMeters](http://rs.tdwg.org/dwc/terms/coordinateUncertaintyInMeters) | Required 
 | [geodeticDatum](http://rs.tdwg.org/dwc/terms/geodeticDatum)       | Required 
-| [locality](http://rs.tdwg.org/dwc/terms/locality)                 | Share if available 
-| [country](http://rs.tdwg.org/dwc/terms/country)                   | Share if applicable 
+| [locality](http://rs.tdwg.org/dwc/terms/locality)                 | Strongly recommended
+| [minimumDepthInMeters](http://rs.tdwg.org/dwc/terms/minimumDepthInMeters) | Strongly recommended 
+| [maximumDepthInMeters](http://rs.tdwg.org/dwc/terms/maximumDepthInMeters) | Strongly recommended 
 | [countryCode](http://rs.tdwg.org/dwc/terms/countryCode)           | Strongly recommended 
-| [minimumDepthInMeters](http://rs.tdwg.org/dwc/terms/minimumDepthInMeters) | Recommended 
-| [maximumDepthInMeters](http://rs.tdwg.org/dwc/terms/maximumDepthInMeters) | Recommended 
+| [country](http://rs.tdwg.org/dwc/terms/country)                   | Share if applicable 
+| [footprintWKT](http://rs.tdwg.org/dwc/terms/footprintWKT)         | Share if applicable 
+| [footprintSRS](http://rs.tdwg.org/dwc/terms/footprintSRS)         | Share if applicable 
 | [verbatimLongitude](http://rs.tdwg.org/dwc/terms/verbatimLongitude) | Share if available 
 | [verbatimLatitude](http://rs.tdwg.org/dwc/terms/verbatimLatitude) | Share if available 
 | [verbatimCoordinates](http://rs.tdwg.org/dwc/terms/verbatimCoordinates) | Share if available 
@@ -36,11 +36,12 @@ If the geometry is a polygon or a line, decimalLongitude and decimalLatitude sho
 
 Useful tool:
 - [Georeferencing calculator](https://georeferencing.org/georefcalculator/gc.html)
+- [OBIS maptool](https://obis.org/maptool/)
 
 ### [locality](http://rs.tdwg.org/dwc/terms/locality)
 
-We recommend to use SCAR Gazetteer to obtain the locality whenever possible: [SCAR Gazetteer](https://data.aad.gov.au/aadc/gaz/scar/) Please keep the original provided locality in verbatimLocality. 
+We recommend to use SCAR Gazetteer to obtain the locality whenever possible: [SCAR Gazetteer](https://data.aad.gov.au/aadc/gaz/scar/) Please keep the original provided locality in `verbatimLocality`. 
 
 ### Recording depth
 
-Please provide the measured value in meters. If original recorded value is not in meters, please keep the original value in verbatimDepth.
+When entering `minimumDepthInMeters` and `maximumDepthInMeters`, ensure these represent the depth where the sample was collected, not the overall depth of the water column. Input values should be in meters. For values not originally in meters, record the initial measurement in `verbatimDepth`. If the depth does not vary, input identical values for both `minimumDepthInMeters` and `maximumDepthInMeters`.
