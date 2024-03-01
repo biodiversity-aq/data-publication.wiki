@@ -32,8 +32,8 @@ infraspecificEpithet | Do not use
 [taxonRank](#taxonRank) | Required
 verbatimTaxonRank | Do not use
 scientificNameAuthorship | Do not use
-[vernacularName](#vernacularName) | Share if available
-[nomenclaturalCode](#nomenclaturalCode) | Do not use
+vernacularName | Share if available
+nomenclaturalCode | Do not use
 taxonomicStatus | Do not use
 nomenclaturalStatus | Do not use
 taxonRemarks | Do not use
@@ -94,9 +94,6 @@ The full scientific name of the genus in which the taxon is classified, preferab
 
 ## taxonRank
 Required. The taxonomic rank of the most specific name in the scientificName. Recommended vocabulary: http://rs.gbif.org/vocabulary/gbif/rank.xml 
-## vernacularName
-## nomenclaturalCode
-
 
 
 
