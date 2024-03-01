@@ -16,9 +16,10 @@
   - [[Data guidelines for record-level terms]]
 
 - Data guidelines based on cores:
+  - [[Data guidelines for sampling events]]
   - [[Data guidelines for occurrences]]
   - [[Data guidelines for checklists]]
-  - [[Data guidelines for sampling events]]
+
 
 - Data guidelines for multimedia dataset:
   - [[Data guidelines for simple multimedia extension]]
