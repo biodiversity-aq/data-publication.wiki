@@ -37,6 +37,8 @@ We encourage you to specify the sampling protocol used together with the DOI of 
 
 > Beam trawl  | Nansen Legacy Sampling Protocols Version 10 (https://doi.org/10.7557/nlrs.6684) 
 
+Please note that OBIS encourages the [use of eMoF to also document sampling instruments and sensors](https://manual.obis.org/vocabulary.html#map-emof-measurement-identifiers-to-preferred-bodc-vocabulary). 
+
 ### [fieldNumber](http://rs.tdwg.org/dwc/terms/fieldNumber)
 
 We encourage to specify station number using this field.
