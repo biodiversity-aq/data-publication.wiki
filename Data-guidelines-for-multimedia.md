@@ -24,9 +24,7 @@ Term | Status
 
 # Details
 
-## type
-
-http://purl.org/dc/terms/type
+## [type](http://purl.org/dc/terms/type)
 
 Please use DCMI Type Vocabulary:
 
@@ -36,9 +34,7 @@ Sound
 MovingImage
 ```
 
-## format 
-
-http://purl.org/dc/terms/format
+## [format](http://purl.org/dc/terms/format)
 
 Please use [IANA registered media types](https://www.iana.org/assignments/media-types/media-types.xhtml).
 
@@ -48,9 +44,7 @@ e.g.
 image/jpeg
 ```
 
-## identifier 
-
-http://purl.org/dc/terms/identifier
+## [identifier](http://purl.org/dc/terms/identifier)
 
 > The public URL that identifies and locates the media file directly, not the html page it might be shown on. For this reason, we recommend to avoid white spaces when naming the media file on Zenodo, using "_" and "-" could improve the readability of the file name.
 
@@ -58,15 +52,11 @@ http://purl.org/dc/terms/identifier
 https://zenodo.org/record/4288311/files/18N0614_d.JPG
 ```
 
-## references 
-
-http://purl.org/dc/terms/references
+## [references](http://purl.org/dc/terms/references)
 
 > An html webpage that shows the image or its metadata. This link should be used for html based image viewers like FSI and should be used as a source link wherever the media item is shown. It is recommended to provide this url even if a media file exists as it will be used for linking out. see also http://rs.tdwg.org/dwc/terms/index.htm#dcterms:references
 
-## title 
-
-http://purl.org/dc/terms/title
+## [title](http://purl.org/dc/terms/title)
 
 > The media item's title. Strongly recommended as in many cases this will be used as the hyperlink text, and should be used accordingly.
 
@@ -82,9 +72,7 @@ Example:
 Charcotia obesa photographed in station [station number] during ANTARXXVII Leg 1 expedition.
 ```
 
-## description 
-
-http://purl.org/dc/terms/description
+## [description](http://purl.org/dc/terms/description) 
 
 > A textual description of the content of the media item
 
@@ -94,9 +82,7 @@ Recommend to follow [recommendation for alt text description for images](https:/
 A Charcotia obesa in a petri dish with a ruler.
 ```
 
-## created 
-
-http://purl.org/dc/terms/created
+## [created](http://purl.org/dc/terms/created)
 
 > [ISO 8601 format](https://www.iso.org/iso-8601-date-and-time-format.html) of date (YYYY-MM-DD) or date/time this media item was taken
 
@@ -104,9 +90,7 @@ http://purl.org/dc/terms/created
 2021-06-10
 ```
 
-## creator
-
-http://purl.org/dc/terms/creator
+## [creator](http://purl.org/dc/terms/creator)
 
 > The person that took the image, recorded the video or sound
 
@@ -114,9 +98,7 @@ http://purl.org/dc/terms/creator
 Anton P. Van de Putte, https://orcid.org/0000-0003-1336-5554 | Yi Ming Gan, https://orcid.org/0000-0001-7087-2646
 ```
 
-## contributor 
-
-http://purl.org/dc/terms/contributor
+## [contributor](http://purl.org/dc/terms/contributor)
 
 > Any contributor in addition to the creator that helped in recording the media item. We recommend to also include ORCID to identify the person. Please separate the persons by pipe " | " if there are more than one contributors.
 
@@ -124,32 +106,24 @@ http://purl.org/dc/terms/contributor
 Anton P. Van de Putte, https://orcid.org/0000-0003-1336-5554 | Yi Ming Gan, https://orcid.org/0000-0001-7087-2646
 ```
 
-## publisher
-
-http://purl.org/dc/terms/publisher
+## [publisher](http://purl.org/dc/terms/publisher)
 
 > An entity responsible for making the image available.
 
-Do not use. The information is available in the metadata.
+Do not use. 
 
-## audience
-
-http://purl.org/dc/terms/audience
+## [audience](http://purl.org/dc/terms/audience)
 
 > A class or description for whom the image is intended or useful
 
 Do not use. 
 
-## source
-
-http://purl.org/dc/terms/source
+## [source](http://purl.org/dc/terms/source)
 
 > If the media item was derived or taken from another source this is the reference to that resource. For example a book from which an image was scanned or the original provider of a photo/graphic, such as photography agencies.
 
 
-## license
-
-http://purl.org/dc/terms/license
+## [license](http://purl.org/dc/terms/license)
 
 > License for this media object. 
 
@@ -160,9 +134,7 @@ https://creativecommons.org/publicdomain/zero/1.0/
 https://creativecommons.org/licenses/by/4.0/
 ```
 
-## rightsHolder
-
-http://purl.org/dc/terms/rightsHolder
+## [rightsHolder](http://purl.org/dc/terms/rightsHolder)
 
 > A person or organization owning or managing rights over the media item.
 
@@ -172,10 +144,8 @@ Please use an URI whenever possible. We recommend using [ORCID](https://orcid.or
 https://ror.org/02y22ws83
 ```
 
-## datasetID
-
-http://rs.tdwg.org/dwc/terms/datasetID
+## [datasetID](http://rs.tdwg.org/dwc/terms/datasetID)
 
 > An identifier for a subset of data. see also http://rs.tdwg.org/dwc/terms/index.htm#datasetID
 
-Do not use
+Do not use.
