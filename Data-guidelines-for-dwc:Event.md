@@ -27,7 +27,7 @@ Please make sure that the value for this field is consistent with the year from 
 
 ### [eventTime](http://rs.tdwg.org/dwc/terms/eventTime)
 
-If the `eventTime` crosses midnight, please use `eventDate` instead. Example:
+Should `eventTime` extend past midnight, opt for `eventDate` and keep `eventTime` empty. Example:
 
 > 2024-02-01T23:58:00Z/2024-02-02T00:05:00Z
 
@@ -39,4 +39,4 @@ We encourage you to specify the sampling protocol used together with the DOI of 
 
 ### [fieldNumber](http://rs.tdwg.org/dwc/terms/fieldNumber)
 
-We encourage to specify station number using this field
+We encourage to specify station number using this field.
