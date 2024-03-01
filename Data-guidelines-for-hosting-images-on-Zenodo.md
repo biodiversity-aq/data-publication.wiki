@@ -4,24 +4,24 @@ Field | Status
 :--|:--
 [Communities](#communities) | Required
 [Upload type](#upload-type) | Required
-[DOI](#doi) | Leave blank
 [Publication date](#publication-date) | Required
 [Title](#title) | Required
 [Authors](#authors) | Required
 [Description](#description) | Required
-[Version](#version) | Recommended
 [Language](#language) | Required
+[License](#license) | Required
+[Contributors](#contributors) | Required
+[DOI](#doi) | Leave blank
+[Version](#version) | Recommended
+[Related works](#related-works) | Recommended
 [Keywords](#keywords) | Recommended
 [Additional notes](#additional-notes) | Recommended
-[License](#license) | Required
-[Related works](#related-works) | Required
-[Contributors](#contributors) | Required
 [References](#references) | Share if available
 
 
-## Upload
+## Tips when upload multimedia files to Zenodo to be hot-linked to simple multimedia extension
 
-All images need to be uploaded to root, otherwise it cannot be hot-linked. Please see example: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4942307.svg)](https://doi.org/10.5281/zenodo.4942307)
+All multimedia files need to be uploaded to root, otherwise it cannot be hot-linked. Please see example: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4942307.svg)](https://doi.org/10.5281/zenodo.4942307)
 
 It is best to avoid having whitespace and special characters for the file names as they will be used to form the urls for the hotlink. Use `-` (hyphen) or `_` (underscore) for delimiter instead. Example:
 
@@ -132,7 +132,7 @@ License: Creative Commons Attribution 4.0 International
 Please include DOI of GBIF dataset here. For example:
 
 ```yaml
-Relation: Is supplemented by
+Relation: Is supplement to
 Identifier: 10.15468/wm92xr
 Scheme: DOI
 Resource type: Dataset
