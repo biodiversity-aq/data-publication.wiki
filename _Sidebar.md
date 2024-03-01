@@ -20,8 +20,6 @@
   - [[Data guidelines for checklists]]
   - [[Data guidelines for sampling events]]
 
-- Data guidelines for extension:
+- Data guidelines for multimedia dataset:
   - [[Data guidelines for images]]
-
-- Guidelines for publishing to external repository
   - [[Data guidelines for publishing images to Zenodo]]
