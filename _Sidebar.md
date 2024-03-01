@@ -21,5 +21,5 @@
   - [[Data guidelines for sampling events]]
 
 - Data guidelines for multimedia dataset:
-  - [[Data guidelines for images]]
-  - [[Data guidelines for publishing images to Zenodo]]
+  - [[Data guidelines for simple multimedia extension]]
+  - [[Data guidelines for hosting images on Zenodo]]
