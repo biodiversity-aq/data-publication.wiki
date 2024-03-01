@@ -12,5 +12,14 @@
 | Identification | [verbatimIdentification](http://rs.tdwg.org/dwc/terms/verbatimIdentification) | Share if applicable |
 | Identification | [identificationQualifier](http://rs.tdwg.org/dwc/terms/identificationQualifier) | Share if applicable |
 
+### Expressing determiner's doubts in taxonomic identification
 
+We recommend to follow the practices in OBIS manual in documenting determiner's doubts about the taxonomic identification: https://manual.obis.org/common_qc.html#low-confidence-taxonomic-identification
 
+### Identifiers for `scientificNameID`
+
+We advise utilizing the [World Register of Marine Species (WoRMS)](https://www.marinespecies.org/) Life Science Identifier (LSID) for the `scientificNameID`. For a detailed guide on matching the `scientificName` with WoRMS and other registers, refer to the OBIS manual's taxon matching workflow: [https://manual.obis.org/name_matching.html#taxon-matching-workflow](https://manual.obis.org/name_matching.html#taxon-matching-workflow).
+
+### `identifiedBy` and `identifiedByID` are used by Bionomia
+
+The fields `identifiedBy` and `identifiedByID` enable [Bionomia](https://bionomia.net/) to associate natural history specimens with the taxonomists who identified them. Additionally, it is considered best practice to recognize the contributions of taxonomists responsible for these identifications.
