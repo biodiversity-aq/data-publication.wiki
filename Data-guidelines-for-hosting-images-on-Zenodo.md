@@ -33,8 +33,8 @@ It is best to avoid having whitespace and special characters for the file names 
 
 Please add the Zenodo repository to
 
-- SCAR Scientific Committee on Antarctic Research
-- SCAR Antarctic Biodiversity Portal
+- [SCAR Scientific Committee on Antarctic Research](https://zenodo.org/communities/scar)
+- [SCAR Antarctic Biodiversity Portal](https://zenodo.org/communities/scar-biodiversity-aq)
 
 ### Upload type
 
@@ -149,7 +149,7 @@ Please include funding source/funding agency requirement.
 
 ### References
 
-Include references in Chicago Manual of style 17th edition (author-date) citation format.
+Please include references in Chicago Manual of style 17th edition (author-date) citation format.
 
 
 
