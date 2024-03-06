@@ -2,9 +2,10 @@
 |-------------------------------------------------------------------|--------------------------------
 | [eventID](#eventID)                   | Required if using Event Core
 | [eventDate](#eventDate)               | Required                       
-| [year](#year)                         | Required           
-| [samplingProtocol](#samplingProtocol) | Recommended                 
-| [eventType](#eventType)               | Share if applicable    
+| [year](#year)                         | Strongly recommended           
+| [samplingProtocol](#samplingProtocol) | Strongly recommended
+| [samplingEffort](#samplingEffort)     | Strongly recommended             
+| [eventType](#eventType)               | Strongly recommended    
 | [eventTime](#eventTime)               | Share if available   
 | [fieldNumber](#fieldNumber)           | Share if available             
 
@@ -39,6 +40,10 @@ We encourage you to specify the sampling protocol used together with the DOI of 
 > Beam trawl  | Nansen Legacy Sampling Protocols Version 10 (https://doi.org/10.7557/nlrs.6684) 
 
 Please note that OBIS encourages the [use of eMoF to also document sampling instruments and sensors](https://manual.obis.org/vocabulary.html#map-emof-measurement-identifiers-to-preferred-bodc-vocabulary). 
+
+### [samplingEffort](http://rs.tdwg.org/dwc/terms/samplingEffort)
+
+Currently there is no controlled vocabulary exists for this term yet, but this term gives data user an idea of effort expanded during the sampling event.
 
 ### [eventType](http://rs.tdwg.org/dwc/terms/eventType)
 
