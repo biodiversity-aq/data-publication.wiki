@@ -17,7 +17,9 @@ We recommend using the wikidata ID as `eventID` for the highest hierarchy if it 
 
 Example:
 
-> https://www.wikidata.org/entity/Q119843670
+> http://www.wikidata.org/entity/Q113302355
+
+An example of how you can use the Wikidata QID as eventID in the highest hierarchy of event: https://www.gbif.org/dataset/7a184e2e-1307-4473-afeb-6355a01b89d6/parentevent/http:~2F~2Fwww.wikidata.org~2Fentity~2FQ113302355
 
 ### [eventDate](http://rs.tdwg.org/dwc/terms/eventDate)
 
