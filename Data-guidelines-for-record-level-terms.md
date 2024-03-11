@@ -3,8 +3,9 @@
 Term | Status
 --- | ---
 [type](#type) | Required *
-[modified](#modified) | Do not use
+[basisOfRecord](#basisofrecord) | Required
 [language](#language) | Required
+[modified](#modified) | Do not use
 [license](#license) | Share if applicable *
 [rightsHolder](#rightsholder) | Share if available
 [accessRights](#accessrights) | Share if available
@@ -17,7 +18,6 @@ Term | Status
 [collectionCode](#collectioncode) | Strongly recommended *
 [datasetName](#datasetname) | Share if applicable *
 [ownerInstitutioncode](#ownerinstitutioncode) | Do not use
-[basisOfRecord](#basisofrecord) | Required
 [informationWithheld](#informationwithheld) | Strongly recommended *
 [dataGeneralizations](#datageneralizations) | Required *
 [dynamicProperties](#dynamicproperties) | Avoid use
@@ -26,33 +26,25 @@ Term | Status
 
 # Details
 
-## type
-
-https://dwc.tdwg.org/terms/#dwc:type
+## [type](https://dwc.tdwg.org/terms/#dwc:type)
 
 The nature or genre of the resource. Must be populated with a value from the [DCMI type vocabulary](https://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/2010-10-11/).
 
 List of valid values is listed here: https://rs.gbif.org/vocabulary/dcterms/type.xml
 
-## modified
-
-https://dwc.tdwg.org/terms/#dcterms:modified
+## [modified](https://dwc.tdwg.org/terms/#dcterms:modified)
 
 Information we might have in our databases is often not reflective of all changes, such as changes in related tables or changes in the mapping. A better metric is the last modified information calculated by GBIF and OBIS.
 
-## language 
+## [language](https://dwc.tdwg.org/terms/#dc:language)
 
-https://dwc.tdwg.org/terms/#dc:language
-
-Must be English
+Example:
 
 ```
 en
 ```
 
-## license 
-
-https://dwc.tdwg.org/terms/#dcterms:license
+## [license](https://dwc.tdwg.org/terms/#dcterms:license) 
 
 According to [GBIF occurrence license processing data blog](https://data-blog.gbif.org/post/gbif-occurrence-license-processing/)
 
@@ -60,24 +52,18 @@ According to [GBIF occurrence license processing data blog](https://data-blog.gb
 
 If a dataset is from literature and have mixed license, specify it here.
 
-## rightsHolder 
-
-https://dwc.tdwg.org/terms/#dcterms:rightsHolder
+## [rightsHolder](https://dwc.tdwg.org/terms/#dcterms:rightsHolder)
 
 Organization who has the rights to the data and in the case of multiple rights holder, the organization who managed/made the decision to release those rights under CC0. Should be a single organization. 
 
 * Acronym of publishing organization - for other datasets
   * Example: `BGM` for Botanical Garden Meise
 
-## accessRights 
-
-https://dwc.tdwg.org/terms/#dcterms:accessRights
+## [accessRights](https://dwc.tdwg.org/terms/#dcterms:accessRights) 
 
 Share if relevant
 
-## bibliographicCitation
-
-https://dwc.tdwg.org/terms/#dcterms:bibliographicCitation
+## [bibliographicCitation](https://dwc.tdwg.org/terms/#dcterms:bibliographicCitation)
 
 `bibliographicCitation` allows for providing different citations on record level, while a single citation for the entire dataset can and should be provided in the metadata (see EML). The citation at record level can have the format of a chapter in a book, where the book is the dataset citation. The record citation will have preference over the dataset citation. We do not, however, recommend to create different citations for every record, as this will explode the number of citations and will hamper the re-use of data. 
 
@@ -90,9 +76,7 @@ This field should not be used if it is a complete new data. Metadata is the plac
 
 - Reference: [Confused about “bibliographicCitation”? You’re not alone](https://discourse.gbif.org/t/confused-about-bibliographiccitation-youre-not-alone/3945)
 
-## references 
-
-https://dwc.tdwg.org/terms/#dcterms:references
+## [references](https://dwc.tdwg.org/terms/#dcterms:references) 
 
 Should be a URL to that record on a public website. 
 
@@ -102,9 +86,7 @@ Example:
 http://waarnemingen.be/waarneming/view/113530380
 ```
 
-## institutionID 
-
-https://dwc.tdwg.org/terms/#dwc:institutionID
+## [institutionID](https://dwc.tdwg.org/terms/#dwc:institutionID) 
 
 We recommend to use [ROR](https://ror.org/) of the institution. 
 
@@ -112,9 +94,7 @@ We recommend to use [ROR](https://ror.org/) of the institution.
 https://ror.org/02y22ws83
 ```
 
-## institutionCode 
-
-https://dwc.tdwg.org/terms/#dwc:institutionCode
+## [institutionCode](https://dwc.tdwg.org/terms/#dwc:institutionCode) 
 
 > institutionCode identifies the custodian institute (often by acronym)
 
@@ -128,15 +108,11 @@ BAS | British Antarctic Survey
 MNA | The Museo Nazionale dell’Antartide (Italian National Antarctic Museum in Genoa)
 RBINS | Royal Belgian Institute of Natural Sciences 
 
-## collectionID 
-
-https://dwc.tdwg.org/terms/#dwc:collectionID
+## [collectionID](https://dwc.tdwg.org/terms/#dwc:collectionID) 
 
 Share if available.
 
-## collectionCode 
-
-https://dwc.tdwg.org/terms/#dwc:collectionCode
+## [collectionCode](https://dwc.tdwg.org/terms/#dwc:collectionCode) 
 
 > `collectionCode` identifies the collection or dataset within that institute. Collections cannot belong to multiple institutes, so all records within a collection should have the same `institutionCode`. 
 
@@ -151,28 +127,20 @@ ABV
 UvA-BiTS
 ```
 
-## ownerInstitutionCode 
+## [ownerInstitutionCode](https://dwc.tdwg.org/terms/#dwc:ownerInstitutionCode)
 
-https://dwc.tdwg.org/terms/#dwc:ownerInstitutionCode
+Do not use this field, it is too similar in definition to `rightsHolder`.
 
-Do not use this field, it is too similar in definition to rightsHolder.
+## [datasetName](https://dwc.tdwg.org/terms/#dwc:datasetName) 
 
-## datasetName 
+Title of the published dataset identifying the data set from which the record was derived. Is useful as a human readable name of originating dataset in aggregated data.
 
-https://dwc.tdwg.org/terms/#dwc:datasetName
-
-Title of the published dataset (same as [title in metadata](https://github.com/biodiversity-aq/data-publication/wiki/Metadata-guidelines#title)) identifying the data set from which the record was derived. Is useful as a human readable name of originating dataset in aggregated data.
-
-## datasetID 
-
-https://dwc.tdwg.org/terms/#dwc:datasetID
+## [datasetID](https://dwc.tdwg.org/terms/#dwc:datasetID) 
 
 Should be the full URL DOI of the dataset. If derived from a source dataset, full URL/DOI should be provided here. 
 
 
-## basisOfRecord 
-
-https://dwc.tdwg.org/terms/#dwc:basisOfRecord
+## [basisOfRecord](https://dwc.tdwg.org/terms/#dwc:basisOfRecord)
 
 basisOfRecord describes the nature of record. It has a to follow a [specific vocabulary](https://rs.gbif.org/vocabulary/dwc/basis_of_record.xml). Some of these might overlap sometimes. That is why it is useful to use `type` as well. 
 
@@ -195,15 +163,11 @@ References:
 - [basisOfRecord from literature #62](https://github.com/tdwg/dwc-qa/issues/62)
 - [Confused about “bibliographicCitation”? You’re not alone](https://discourse.gbif.org/t/confused-about-bibliographiccitation-youre-not-alone/3945)
 
-## informationWithheld 
-
-https://dwc.tdwg.org/terms/#dwc:informationWithheld
+## [informationWithheld](https://dwc.tdwg.org/terms/#dwc:informationWithheld)
 
 Strongly recommended if substantial information is withheld (measurements, etc.). Only use the value “see metadata” and indicate in [second paragraph of description](https://github.com/biodiversity-aq/data-publication/wiki/Basic-metadata#description).
 
-## dataGeneralizations 
-
-https://dwc.tdwg.org/terms/#dwc:dataGeneralizations
+## [dataGeneralizations](https://dwc.tdwg.org/terms/#dwc:dataGeneralizations)
 
 `dataGeneralizations` refers to actions taken to make the shared data less specific or complete than in its original form. Suggests that alternative data of higher quality may be available on request. This can be the case for occurrences of vulnerable or endangered species and there positions are converted to the center of grid cells.
 
@@ -215,9 +179,7 @@ Example:
 Coordinates are generalized to a 5x5km UTM grid
 ```
 
-## dynamicProperties 
-
-https://dwc.tdwg.org/terms/#dwc:dynamicProperties
+## [dynamicProperties](https://dwc.tdwg.org/terms/#dwc:dynamicProperties)
 
 Avoid use. Use [measurements or facts extension](http://rs.gbif.org/extension/dwc/measurements_or_facts.xml) instead. If included, format as JSON.
 
