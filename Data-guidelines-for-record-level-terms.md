@@ -52,6 +52,8 @@ According to [GBIF occurrence license processing data blog](https://data-blog.gb
 
 If a dataset is from literature and have mixed license, specify it here.
 
+If you want to have a deep dive of how GBIF processed occurrence license, it is documented in the blog post: [GBIF occurrence license processing](https://data-blog.gbif.org/post/gbif-occurrence-license-processing/)
+
 ## [rightsHolder](https://dwc.tdwg.org/terms/#dcterms:rightsHolder)
 
 Organization who has the rights to the data and in the case of multiple rights holder, the organization who managed/made the decision to release those rights under CC0. Should be a single organization. 
@@ -74,7 +76,7 @@ This field should not be used if it is a complete new data. Metadata is the plac
 1. References used to aid identifications. These references should be placed under `identificationReferences`.
 2. Sources used in a literature or online search for occurrences. These should be placed under `associatedReferences`.
 
-- Reference: [Confused about “bibliographicCitation”? You’re not alone](https://discourse.gbif.org/t/confused-about-bibliographiccitation-youre-not-alone/3945)
+- Please see more details in the post: [Confused about “bibliographicCitation”? You’re not alone](https://discourse.gbif.org/t/confused-about-bibliographiccitation-youre-not-alone/3945)
 
 ## [references](https://dwc.tdwg.org/terms/#dcterms:references) 
 
@@ -146,8 +148,6 @@ basisOfRecord describes the nature of record. It has a to follow a [specific voc
 
 When the `basisOfRecord` is a `preservedSpecimen`, `LivingSpecimen` or `FossilSpecimen` please also add the `institutionCode`, `institutionID`, `collectionCode`, `collectionID` and `catalogNumber`, which will enable people to visit the collection and re-examine the material. 
 
-Sometimes, for example in case of living specimens, a dataset can contain records pointing to the origin, the in-situ sampling position as well as a record referring to the ex-situ collection. In this case please add the event type information in `type` (e.g. `eventID`, `parentEventID`).
-
 If you want to add a record from literature you should use 
 
 Darwin Core term | value | remarks
@@ -158,10 +158,7 @@ dwc:typeStatus | the type status of the occurrence
 dwc:associatedReferences | sources used in a literature or online search for occurrences
 ?dc:references | doi of the literature
 
-References: 
-
-- [basisOfRecord from literature #62](https://github.com/tdwg/dwc-qa/issues/62)
-- [Confused about “bibliographicCitation”? You’re not alone](https://discourse.gbif.org/t/confused-about-bibliographiccitation-youre-not-alone/3945)
+Please see detail discussions on this thread: [basisOfRecord from literature #62](https://github.com/tdwg/dwc-qa/issues/62)
 
 ## [informationWithheld](https://dwc.tdwg.org/terms/#dwc:informationWithheld)
 
@@ -186,7 +183,11 @@ Avoid use. Use [measurements or facts extension](http://rs.gbif.org/extension/dw
 
 # See also 
 
-This section also include recommendations from 
+## How GBIF links specimen occurrences to [Global Registry of Scientific Collections](https://scientific-collections.gbif.org/)
+
+Please consult the blog post: [We changed the way we link occurrences to GRSciColl](https://discourse.gbif.org/t/we-changed-the-way-we-link-occurrences-to-grscicoll/4147)
+
+## Other resources
 
 - [OBIS manual](https://manual.obis.org/darwin_core.html#darwin-core-terms)
 - [Darwin Core quick reference guide](https://dwc.tdwg.org/terms/#record-level)
