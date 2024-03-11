@@ -23,7 +23,7 @@ An example of how you can use the Wikidata QID as eventID in the highest hierarc
 
 ### [eventDate](http://rs.tdwg.org/dwc/terms/eventDate)
 
-[ISO 8601 durations](https://en.wikipedia.org/wiki/ISO_8601#Durations) should not be used. How [GBIF](https://www.gbif.org/) interprets temporal information is documented in the [technical documentation](https://techdocs.gbif.org/en/data-processing/temporal-interpretation).
+[ISO 8601 durations](https://en.wikipedia.org/wiki/ISO_8601#Durations) should not be used. How [GBIF](https://www.gbif.org/) interprets temporal information is documented in the [technical documentation](https://techdocs.gbif.org/en/data-processing/temporal-interpretation). Guidance from OBIS is specified in the [manual](https://manual.obis.org/common_formatissues.html#temporal-dates-and-times).
 
 ### [year](http://rs.tdwg.org/dwc/terms/year)  
 
