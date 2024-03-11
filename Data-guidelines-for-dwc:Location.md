@@ -34,9 +34,10 @@ Useful tools for coordinate conversion:
 
 If the geometry is a polygon or a line, decimalLongitude and decimalLatitude should be the centroid. If the geometry is a polygon, the well-known text needs to be closed with the first coordinate in clockwise order. You can visualise the WKT at [wktmap.com](https://wktmap.com/). Please consult [OBIS manual](https://manual.obis.org/darwin_core.html#location) and [Georeferencing Best Practices](https://docs.gbif.org/georeferencing-best-practices/1.0/en/#extent-of-a-location). 
 
-Useful tool:
+Useful tools:
 - [Georeferencing calculator](https://georeferencing.org/georefcalculator/gc.html)
 - [OBIS maptool](https://obis.org/maptool/)
+- [obistools](https://github.com/iobis/obistools) can be used to calculate centroid and `coordinateUncertaintyInMeters`.
 
 ### [locality](http://rs.tdwg.org/dwc/terms/locality)
 
