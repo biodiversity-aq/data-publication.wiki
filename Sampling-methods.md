@@ -1,4 +1,4 @@
-## Sampling methods
+Example of how sampling methods can be documented is shown below:
 
 ### [Study extent](https://sbclter.msi.ucsb.edu/external/InformationManagement/EML_211_schema/docs/eml-2.1.1/eml-methods.html#studyExtent)
 
