@@ -30,7 +30,7 @@ Both GBIF and OBIS have required fields when come to Darwin Core. Their requirem
 
 ## Quality Control
 
-There are various ways to detects errors in data. OBIS listed some tools in the [manual](https://manual.obis.org/data_qc.html#data-quality-control) for this purpose. We also recommend the use of [GBIF data validator](https://www.gbif.org/tool/81281/gbif-data-validator) and [OpenRefine](https://openrefine.org/) for data cleaning. [Data Cleaning with OpenRefine for Ecologists](https://datacarpentry.org/OpenRefine-ecology-lesson/) may interest you.
+There are various ways to detects errors and amend data. OBIS listed some tools in the [manual](https://manual.obis.org/data_qc.html#data-quality-control) for this purpose. We also recommend the use of [GBIF data validator](https://www.gbif.org/tool/81281/gbif-data-validator) and [OpenRefine](https://openrefine.org/) for data cleaning. [Data Cleaning with OpenRefine for Ecologists](https://datacarpentry.org/OpenRefine-ecology-lesson/) may interest you.
 
 
 ## References
