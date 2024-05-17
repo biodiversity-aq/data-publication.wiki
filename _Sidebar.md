@@ -20,7 +20,8 @@
   - [[Data guidelines for occurrences]]
   - [[Data guidelines for checklists]]
 
-
 - Data guidelines for multimedia dataset:
   - [[Data guidelines for simple multimedia extension]]
   - [[Data guidelines for hosting images on Zenodo]]
+
+- [[Data quality]]
