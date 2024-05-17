@@ -22,7 +22,7 @@ Please distinguish zeros and null in your data as they mean different things. A 
 
 ### Required fields
 
-Both GBIF and OBIS have required fields when come to Darwin Core. Their requirements are listed below:
+Both GBIF and OBIS have required fields for Darwin Core. Their requirements are listed below:
 
 - marine biodiversity data (OBIS): https://manual.obis.org/darwin_core.html#darwin-core-dwc-terms
 - any biodiversity data (GBIF): https://www.gbif.org/data-quality-requirements
