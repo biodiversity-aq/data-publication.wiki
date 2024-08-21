@@ -17,7 +17,10 @@
 
 ### [occurrenceID](http://rs.tdwg.org/dwc/terms/occurrenceID)
 
-Should be globally unique and ideally **stable**. You can use an [online UUID generator](https://www.uuidgenerator.net/version4) for this. 
+Should be globally unique and ideally **stable**. You can use an [online UUID generator](https://www.uuidgenerator.net/version4) for this.
+
+[!NOTE] 
+Please consider the stability of occurrenceID upon update. If the opaque identifier will be regenerated, you can use transparent identifier by concatenating columns that are least likely to change
 
 ### [occurrenceStatus](http://rs.tdwg.org/dwc/terms/occurrenceStatus)
 
